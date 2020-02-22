@@ -14,3 +14,4 @@ There are many ways to sort different inventory. You can find a list of all poss
 ### Sorting Configuration
 * Blacklist Command: [/blacklist](https://github.com/tom2208/ChestCleaner/wiki/Command-blacklist)
 * Timer Command: [/timer](https://github.com/tom2208/ChestCleaner/wiki/Command-timer)
+* Sortingconfig Command: [/sortingconfig](https://github.com/tom2208/ChestCleaner/wiki/Command-sortingconfig)
