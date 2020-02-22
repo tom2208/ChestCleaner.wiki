@@ -1,0 +1,22 @@
+## Sorting Patterns and Evaluators
+A sorting pattern is the path how the algorithm puts the items into the inventory. A Evaluator evaluates the items while sorting. That means which item comes before another item. The difference between a sorting pattern and an evaluator is the evaluator is sorting the list of items and the sorting pattern is the way the items form the list are getting put into the inventory (Examples: ).
+
+## Sorting Pattern Commands
+
+
+## Sorting Patterns With IDs
+_**ID: LEFT_TO_RIGHT_TOP_TO_BOTTOM**_
+
+![ID: LEFT_TO_RIGHT_TOP_TO_BOTTOM](https://proxy.spigotmc.org/8de9ec5b33983c394d9aef4db7717871e520146c?url=http%3A%2F%2Fwww.mediafire.com%2Fconvkey%2Ff1e3%2Ff8jccby2zjaohlvzg.jpg)
+
+_**ID: RIGHT_TO_LEFT_BOTTOM_TO_TOP**_
+
+![ID: RIGHT_TO_LEFT_BOTTOM_TO_TOP](https://proxy.spigotmc.org/e87a313db7c3525c36150744ee30e1ec76c66ddb?url=http%3A%2F%2Fwww.mediafire.com%2Fconvkey%2F1760%2Frle71sr5y4ktivbzg.jpg)
+
+_**ID: TOP_TO_BOTTOM_LEFT_TO_RIGHT**_
+
+![ID: TOP_TO_BOTTOM_LEFT_TO_RIGHT](https://proxy.spigotmc.org/55b95c433be9be4acee2854f9e144ca29e3b8aca?url=http%3A%2F%2Fwww.mediafire.com%2Fconvkey%2F69ac%2F4g41bxcw40zelv4zg.jpg)
+
+**_ID: BOTTOM_TO_TOP_LEFT_TO_RIGHT_**
+
+![ID: BOTTOM_TO_TOP_LEFT_TO_RIGHT](https://proxy.spigotmc.org/8ae91abe288fdbfcbc44cfb8a39fb58a9432b2c3?url=http%3A%2F%2Fwww.mediafire.com%2Fconvkey%2F5cc2%2Fg6w538t4ndv3jbzzg.jpg)
