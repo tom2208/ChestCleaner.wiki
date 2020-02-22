@@ -3,7 +3,7 @@ With this command you can configure the cleaning item and give it to players.
 ### Commands For Giving The Cleaning Item
 * **/cleaningitem get** : Gives you a cleaning item. Permission for this command: `chestcleaner.cmd.cleaningitem.get`
 
-* **/cleaningitem give [playerName/@a]** : Gives a cleaning item to a player with the name **_[playerName]_** or to all player with '**_@a_**'. Permission for this command: `chestcleaner.cmd.cleaningitem.give`
+* **/cleaningitem give _[playerName/@a]_** : Gives a cleaning item to a player with the name **_[playerName]_** or to all player with '**_@a_**'. Permission for this command: `chestcleaner.cmd.cleaningitem.give`
 
 ### Configuration Commands Of The Cleaning Item
 * **/cleaningitem rename [_name_]** : Changes the name of the cleaning item to **[_name_]**  (You can use color-codes like: &1, &5, .. https://minecraft.tools/en/color-code.php just replace "§" to "&"). That doesn't mean that old cleaning items will get a new name, instead they will not work anymore. To get the working cleaning item use /cleaningitem get.
