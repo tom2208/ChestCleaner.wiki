@@ -1,4 +1,3 @@
-# Command /cleaninventory
 This commands sorts an inventory that is associated with a block (like a chest).
 ## Permission
 `chestcleaner.cmd.cleaninventory`
