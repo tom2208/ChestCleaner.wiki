@@ -6,17 +6,17 @@ With this command you can configure the cleaning item and give it to players.
 * **/cleaningitem give _[playerName/@a]_** : Gives a cleaning item to a player with the name **_[playerName]_** or to all player with '**_@a_**'. Permission for this command: `chestcleaner.cmd.cleaningitem.give`
 
 ### Configuration Commands Of The Cleaning Item
-* **/cleaningitem rename [_name_]** : Changes the name of the cleaning item to **[_name_]**  (You can use color-codes like: &1, &5, .. https://minecraft.tools/en/color-code.php just replace "§" to "&"). That doesn't mean that old cleaning items will get a new name, instead they will not work anymore. To get the working cleaning item use /cleaningitem get.
+* **/cleaningitem rename _[name]_** : Changes the name of the cleaning item to **[_name_]**  (You can use color-codes like: &1, &5, .. https://minecraft.tools/en/color-code.php just replace "§" to "&"). That doesn't mean that old cleaning items will get a new name, instead they will not work anymore. To get the working cleaning item use /cleaningitem get.
 Permission for this command: `chestcleaner.cmd.cleaningitem.rename`
 
 * **/cleaningitem setitem** : Sets the cleaning item to the item you're holding in your main hand. Permission for this command: `chestcleaner.cmd.cleaningitem.setitem`
 
-* **/cleaningitem setlore [lore]** : Sets the lore of the cleaning item (thats a text you can see if you hover over the item) . You can use color-codes like: &1, &5, .. https://minecraft.tools/en/color-code.php just replace "§" to "&". That doesn't mean that old cleaning items will get a new lore, instead they will not work anymore. To get the working cleaning item use /cleaningitem get. Permission for this command: `chestcleaner.cmd.cleaningitem.setlore`
+* **/cleaningitem setlore _[lore]_** : Sets the lore of the cleaning item (thats a text you can see if you hover over the item) . You can use color-codes like: &1, &5, .. https://minecraft.tools/en/color-code.php just replace "§" to "&". That doesn't mean that old cleaning items will get a new lore, instead they will not work anymore. To get the working cleaning item use /cleaningitem get. Permission for this command: `chestcleaner.cmd.cleaningitem.setlore`
 
-* **/cleaningitem setActive [true/false]** : Activates or deactivates the functionality of the cleaningitem for all player. Permission for the command: `chestcleaner.cmd.cleaningitem.setactive`
+* **/cleaningitem setActive _[true/false]_** : Activates or deactivates the functionality of the cleaningitem for all player. Permission for the command: `chestcleaner.cmd.cleaningitem.setactive`
 
-* **/cleaningitem setDurabilityLoss [true/false]** : "true" activates that your item will get damage or its amount gets reduced by one if its is stackable like iron, if you're using it to sort. "false" deactivates it. Permission for this command: `chestcleaner.cmd.cleaningitem.setdurabilityloss`
+* **/cleaningitem setDurabilityLoss _[true/false]_** : "true" activates that your item will get damage or its amount gets reduced by one if its is stackable like iron, if you're using it to sort. "false" deactivates it. Permission for this command: `chestcleaner.cmd.cleaningitem.setdurabilityloss`
 
-* **/cleaningitem setEventDetectionMode [true/false]** : Activates or deactivates the event-detection-mode.
+* **/cleaningitem setEventDetectionMode _[true/false]_** : Activates or deactivates the event-detection-mode.
 If this mode is active the plugin will get the inventories if your opening an inventory, as a player, while holding your cleaning item. Thats usefull if you dont want other players to sort the chests of others, because you will only be able to sort inventories you are able to open. The disadvantage is: that method has some confilcts with other plugins, inventories that are opened by other plugins will get sorted.
 For that case i have implemented a iterator method (that will be active if the eventDetectionMode is set to false), that means the plugins uses the block the player is looking on, like the command **cleaninventory**. The problem is, players are able to sort every chest. Permission for this command: `chestcleaner.cmd.cleaningitem.seteventdetectionmode`
