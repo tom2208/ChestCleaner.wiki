@@ -1,7 +1,10 @@
 ## Sorting Patterns and Evaluators
-A sorting pattern is the path how the algorithm puts the items into the inventory. A Evaluator evaluates the items while sorting. That means which item comes before another item. The difference between a sorting pattern and an evaluator is the evaluator is sorting the list of items and the sorting pattern is the way the items form the list are getting put into the inventory (Examples: ).
+A sorting pattern is the path how the algorithm puts the items into the inventory. A Evaluator evaluates the items while sorting. That means which item comes before another item. The difference between a sorting pattern and an evaluator is the evaluator is sorting the list of items and the sorting pattern is the way the items form the list are getting put into the inventory (Examples of Patterns: https://github.com/tom2208/ChestCleaner/wiki/Command-sortingconfig#sorting-patterns-with-ids).
 
-## Sorting Pattern Commands
+## Syntax and Usage
+* **/sortingconfig pattern _[PATTERN_ID]_** : Sets the sorting pattern of the player performing this command. It will not effect other players. Permissions of this Command: `chestcleaner.cmd.sortingconfig.pattern`
+
+* **/sortingconfig evaluator _[EVALUATOR_ID]_** : Sets the evaluator of the player performing this command. It will not effect other players. Permission for this command: `chestcleaner.cmd.sortingconfig.evaluator`
 
 
 ## Sorting Patterns With IDs
