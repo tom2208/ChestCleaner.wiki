@@ -31,6 +31,13 @@ _**ID: TOP_TO_BOTTOM_LEFT_TO_RIGHT**_
 
 **_ID: BEGIN_BACK_STRING_** (bottom arrangement) Sorts the items alphabetically beginning at the first character.
 
+## Admin Configuration
+* **/sortingconfig adminconfig setdefaultpattern _[PATTERN_ID]_** : Sets the default sorting patter, that gets used if the player sets no preverence with /sortingconfig pattern.
+Permission: `chestcleaner.cmd.sorting.config.admincontrol`
+
+* **/sortingconfig adminconfig setdefaultevaluator _[EVALUATOR_ID]_** : Sets the default evaluator, that gets used if the player sets no preverence with /sortingconfig evaluator.
+Permission: `chestcleaner.cmd.sorting.config.admincontrol`
+
 ## Example:
 For patterns: `/sortingconfig pattern TOP_TO_BOTTOM_LEFT_TO_RIGHT`
 
