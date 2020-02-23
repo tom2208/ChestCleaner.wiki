@@ -26,6 +26,9 @@ _**ID: TOP_TO_BOTTOM_LEFT_TO_RIGHT**_
 
 ## Evaluator
 ![](https://proxy.spigotmc.org/6c2bf66e34454fa32f69928b63082705e7c7a436?url=http%3A%2F%2Fwww.mediafire.com%2Fconvkey%2Fc4e5%2Fsw3qv1p7oi3d7olzg.jpg)
+**_ID: BACK_BEGIN_** (top arrangement) Sorts the items alphabetically beginning with last character.
+
+**_ID: BEGIN_BACK_** (bottom arrangement) Sorts the items alphabetically beginning at the first character.
 
 ## Example:
 For patterns: `/sortingconfig pattern TOP_TO_BOTTOM_LEFT_TO_RIGHT`
