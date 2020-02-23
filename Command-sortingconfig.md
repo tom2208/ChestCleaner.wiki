@@ -23,3 +23,8 @@ _**ID: TOP_TO_BOTTOM_LEFT_TO_RIGHT**_
 **_ID: BOTTOM_TO_TOP_LEFT_TO_RIGHT_**
 
 ![ID: BOTTOM_TO_TOP_LEFT_TO_RIGHT](https://proxy.spigotmc.org/8ae91abe288fdbfcbc44cfb8a39fb58a9432b2c3?url=http%3A%2F%2Fwww.mediafire.com%2Fconvkey%2F5cc2%2Fg6w538t4ndv3jbzzg.jpg)
+
+## Example:
+For patterns: `/sortingconfig pattern TOP_TO_BOTTOM_LEFT_TO_RIGHT`
+
+For evaluators: `/sortingconfig evaluator BACK_BEGIN`
