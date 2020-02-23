@@ -1,7 +1,5 @@
 Welcome to the ChestCleaner wiki! Here you can find tutorials and explanations for all (if the wiki is finished) features of the plugin.
 
-![](https://www.spigotmc.org/attachments/bild-gif.238343/)
-
 ## Installation
 * Download the **ChestCleaner.jar** form spigot: https://www.spigotmc.org/resources/chestcleaner-sorting-plugin-api.40313/
 * Move the **ChestCleaner.jar** from your download folder into the plugin folder of your spigot server.
