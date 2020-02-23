@@ -20,3 +20,9 @@ Permission for this command: `chestcleaner.cmd.cleaningitem.rename`
 * **/cleaningitem setEventDetectionMode _[true/false]_** : Activates or deactivates the event-detection-mode.
 If this mode is active the plugin will get the inventories if your opening an inventory, as a player, while holding your cleaning item. Thats usefull if you dont want other players to sort the chests of others, because you will only be able to sort inventories you are able to open. The disadvantage is: that method has some confilcts with other plugins, inventories that are opened by other plugins will get sorted.
 For that case i have implemented a iterator method (that will be active if the eventDetectionMode is set to false), that means the plugins uses the block the player is looking on, like the command **cleaninventory**. The problem is, players are able to sort every chest. Permission for this command: `chestcleaner.cmd.cleaningitem.seteventdetectionmode`
+
+## Examples
+1. Hold a **iron axe** in your hand and use `/cleaningitem setitem`. Your cleaning item is now a iron axe.
+2. Now we rename the item: `/cleaningitem rename &6Cleaning &cAxe`&6 makes the color goldes, &c light red (Use & instead of § https://minecraft.tools/en/color-code.php)
+3. So that the player know what this item does we add a lore to our item: `/cleaningitem setLore &eYou can sort inventories with this item.` (You can see the lore by hovering over the item)
+4. We want that the tool gets damaged by using it, so we activate this with this command `/cleaningitem setDurabilityLoss true`
