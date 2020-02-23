@@ -24,6 +24,9 @@ _**ID: TOP_TO_BOTTOM_LEFT_TO_RIGHT**_
 
 ![ID: BOTTOM_TO_TOP_LEFT_TO_RIGHT](https://proxy.spigotmc.org/8ae91abe288fdbfcbc44cfb8a39fb58a9432b2c3?url=http%3A%2F%2Fwww.mediafire.com%2Fconvkey%2F5cc2%2Fg6w538t4ndv3jbzzg.jpg)
 
+## Evaluator
+![](https://proxy.spigotmc.org/6c2bf66e34454fa32f69928b63082705e7c7a436?url=http%3A%2F%2Fwww.mediafire.com%2Fconvkey%2Fc4e5%2Fsw3qv1p7oi3d7olzg.jpg)
+
 ## Example:
 For patterns: `/sortingconfig pattern TOP_TO_BOTTOM_LEFT_TO_RIGHT`
 
