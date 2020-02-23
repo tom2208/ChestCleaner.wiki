@@ -24,3 +24,19 @@ There are many ways to sort different inventory. You can find a list of all poss
 
 ### Other
 `chestcleaner.update` : If you have that permission, you will get a message on joining your server if this plugin has a new update available.
+
+You can set cleanInventorypermissionactive = false in the config. On this way you deactivate the permission for the cleaninventory command.
+
+By setting consumablesrefill or blockrefill to true or false, you can activate or deactivate that feature.
+
+If you are an operator (/op <name>) you have every permission among others "chestcleaner.timer.noeffect", because of that the timer will have no effekt on you, as an operator, if you have actived it. (So just dont wonder, it will work for your other useres)
+
+You can select a craftable or stackable item for your cleaning item. If you do so players can craft their items themself, using sources to "pay" for the sorting, like the gold for the golden hoe.
+If you pick a craftable item for example a gold nugget, then the item gets removed from your inventory, like you're "paying" an item, in my example a gold nugget.
+
+## config.yml
+% indicates a variable, for something like time or a player etc. Use them like they are, only in the same line and with the same spelling. (My plugin replaces the charsequence "%variable" to the specific information like the timer or something else)
+No whitespace behind the lines. "true " -> "true"
+If you failed by editing the config.yml, just delete the ChestCleaner folder in the plugin folder and restart or reload the server.
+
+You can disable (by perssions) the command function for players, then they can't sort other players (protected) chests. They can only sort there own inventories (inventories they can open) with the cleaning item then.
