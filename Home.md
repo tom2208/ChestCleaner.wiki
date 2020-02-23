@@ -15,7 +15,7 @@ There are many ways to sort different inventory. You can find a list of all poss
 * Blacklist Command: [/blacklist](https://github.com/tom2208/ChestCleaner/wiki/Command-blacklist)
 * Timer Command: [/timer](https://github.com/tom2208/ChestCleaner/wiki/Command-timer)
 * Sortingconfig Command: [/sortingconfig](https://github.com/tom2208/ChestCleaner/wiki/Command-sortingconfig)
-* Cleaning Item Command: [/cleaningitem](https://github.com/tom2208/ChestCleaner/wiki/Command-cleaningitem
+* Cleaning Item Command: [/cleaningitem](https://github.com/tom2208/ChestCleaner/wiki/Command-cleaningitem)
 
 ### Autorefill
 * `chestcleaner.autorefill.consumables` : That permission allows you to get your consumables autorefilled into the hotbar or extra-slot.
