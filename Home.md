@@ -3,7 +3,7 @@ Welcome to the ChestCleaner wiki! Here you can find tutorials and explanations f
 ## Installation
 * Download the **ChestCleaner.jar** form spigot: https://www.spigotmc.org/resources/chestcleaner-sorting-plugin-api.40313/
 * Move the **ChestCleaner.jar** from your download folder into the plugin foder of your spigot server.
-* Start the server. If everything works you will get this "_[ChestCleaner] Enabling ChestCleaner v1.7_"  without an error message in your console and if you look into your plugin folder you will see that a ChestCleaner folder was generaded with a **config.yml** in it. To reset the whole plugin configuration delete the config.yml.
+* Start the server. If everything works you will get this "_[ChestCleaner] Enabling ChestCleaner v1.7_"  without an error message in your console and if you look into your plugin folder you will see that a ChestCleaner folder was generaded with a **config.yml** in it. **To reset the whole plugin configuration delete the config.yml.**
 
 ## Features
 ### Sorting Inventories
