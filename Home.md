@@ -23,4 +23,4 @@ There are many ways to sort different inventory. You can find a list of all poss
 * `chestcleaner.autorefill.blocks` : That permission allows you to get your blocks autorefilled into the hotbar or extra-slot.
 
 ### Other
-`chestcleaner.update` : If you have that permission, you will get a message if this plugin has new update available.
+`chestcleaner.update` : If you have that permission, you will get a message on joining your server if this plugin has a new update available.
