@@ -9,7 +9,7 @@ Welcome to the ChestCleaner wiki! Here you can find tutorials and explanations f
 ### Sorting Inventories
 There are many ways to sort different inventory. You can find a list of all possibilities and configuration option here:
 * Sorting Command: [/sortinventory](https://github.com/tom2208/ChestCleaner/wiki/Sorting-Command)
-* Cleaning Item Command: [/cleanitem](https://github.com/tom2208/ChestCleaner/wiki/Command-cleaningitem)
+* Cleaning Item Command: [/cleaningitem](https://github.com/tom2208/ChestCleaner/wiki/Command-cleaningitem)
 
 ### Sorting Configuration
 * Blacklist Command: [/blacklist](https://github.com/tom2208/ChestCleaner/wiki/Command-blacklist)
