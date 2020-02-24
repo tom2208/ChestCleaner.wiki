@@ -1,4 +1,4 @@
-Welcome to the ChestCleaner wiki! Here you can find tutorials and explanations for all (if the wiki is finished) features of the plugin. [Wiki for developers](https://github.com/tom2208/ChestCleaner/wiki/For-Developers)
+Welcome to the ChestCleaner wiki! Here you can find tutorials and explanations for all (if the wiki is finished) features of the plugin. Here is the [Wiki for developers.](https://github.com/tom2208/ChestCleaner/wiki/For-Developers)
 
 ## Installation
 * Download the **ChestCleaner.jar** form spigot: https://www.spigotmc.org/resources/chestcleaner-sorting-plugin-api.40313/
