@@ -5,44 +5,16 @@
 
 ## Package and File Explainations
 chestcleaner/
-     * commands/
-           * BlackListCommand.java
-           * CleaningItemCommand.java
-           * CleanInventoryCommand.java
-           * SortingConfigCommand.java
-           * TimerCommand.java
-     * config/
-           - Config.java
+     - commands/
+     - config/
      - listeners/
            - DataLoadingListener.java
            - RefillListener.java
            - SortingListener.java
      - main/
-           - Main.java
-           - UpdateChecker.java
      - playerdata/
-           - PlayerData.java
-           - PlayerDataManager.java
      - sorting/
-           - AmountSorter.java
-           - InventorySorter.java
-           - Quicksort.java
-           - SortingPattern.java
            - evaluator/
-                 - BackBeginStringEvaluator.java
-                 - BeginBackStringEvaluator.java
-                 - Evaluator.java
-                 - EvaluatorType.java
      - timer/
-           - Counter.java
-           - Timer.java
      - utils
-           - BlockDetector.java
-           - InventoryConverter.java
-           - InventoryDetector.java
-           - MaterialListUtils.java
            - messages/
-                 - MessageID.java
-                 - MessageSystem.java
-                 - MessageType.java
-                 - StringTable.java
