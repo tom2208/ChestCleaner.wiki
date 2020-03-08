@@ -4,14 +4,14 @@
 * We use [JavaDoc standards](https://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) to comment our code (https://en.wikipedia.org/wiki/Javadoc)
 
 ## Package and File Explainations
-- chestcleaner/
-     - commands/
-           - BlackListCommand.java
-           - CleaningItemCommand.java
-           - CleanInventoryCommand.java
-           - SortingConfigCommand.java
-           - TimerCommand.java
-     - config/
+chestcleaner/
+     * commands/
+           * BlackListCommand.java
+           * CleaningItemCommand.java
+           * CleanInventoryCommand.java
+           * SortingConfigCommand.java
+           * TimerCommand.java
+     * config/
            - Config.java
      - listeners/
            - DataLoadingListener.java
