@@ -24,5 +24,5 @@ For that case i have implemented a iterator method (that will be active if the e
 ## Examples
 1. Hold a **iron axe** in your hand and use `/cleaningitem setitem`. Your cleaning item is now a iron axe.
 2. Now we rename the item: `/cleaningitem rename &6Cleaning &cAxe`&6 makes the color goldes, &c light red (Use & instead of § https://minecraft.tools/en/color-code.php)
-3. So that the player know what this item does we add a lore to our item: `/cleaningitem setLore &eYou can sort inventories with this item.` (You can see the lore by hovering over the item)
+3. So that the player knows what this item does we add a lore to our item: `/cleaningitem setLore &eYou can sort inventories with this item.` (You can see the lore by hovering over the item)
 4. We want that the tool gets damaged by using it, so we activate this with this command `/cleaningitem setDurabilityLoss true`
