@@ -20,7 +20,8 @@
 * `/cleaningitem eventDetectionMode <true/false>` set eventDetectionMode active
 
 **blacklist**
-* `/blacklist <sorting/inventory>` get blacklist
+* `/blacklist <sorting/inventory> list` get blacklist
+* `/blacklist <sorting/inventory> list <page>` get blacklist
 * `/blacklist <sorting/inventory> clear` clear blacklist
 * `/blacklist <sorting/inventory> add` add item in hand to blacklist
 * `/blacklist <sorting/inventory> add <name>` add item to blacklist
