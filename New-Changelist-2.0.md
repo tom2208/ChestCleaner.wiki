@@ -1,4 +1,4 @@
-* Replaced the Evaluator with [[Categories|New-Categories.md]]
+* Replaced the Evaluator with [[Categories|wiki/New-Categories.md]]
 * changed all the message keys. New Files will be created for each new ChestCleaner version,
 so you will have to copy/paste your messages manually from the previous Resource Files.
 * Changed/Added Permissions. See [Permissions](#permissions) for details.
@@ -32,7 +32,7 @@ so you will have to copy/paste your messages manually from the previous Resource
 | - | chestcleaner.cmd.admin.*
 | - | chestcleaner.cmd.admin.cleaningitem.*
 
-* see [[Permissions|New-Permissions.md]] for an Overview of all Permissions.
+* see [[Permissions|wiki/New-Permissions.md]] for an Overview of all Permissions.
 
 ## Commands
 * config commands without argument now show the current value instead of an error
@@ -65,4 +65,4 @@ so you will have to copy/paste your messages manually from the previous Resource
 | `/cooldown setCooldown` | `/sortingadmin cooldown`
 | `/cooldown setActive` | `/sortingadmin cooldown active`
 
-* see [[Commands|New-Overview-Commands.md]] for an Overview of all Commands.
+* see [[Commands|wiki/New-Overview-Commands.md]] for an Overview of all Commands.
