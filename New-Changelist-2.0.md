@@ -1,4 +1,4 @@
-* Replaced the Evaluator with [Categories](https://github.com/tom2208/ChestCleaner/wiki/New-Categories.md)
+* Replaced the Evaluator with [Categories](https://github.com/tom2208/ChestCleaner/wiki/New-Categories)
 * changed all the message keys. New Files will be created for each new ChestCleaner version,
 so you will have to copy/paste your messages manually from the previous Resource Files.
 * Changed/Added Permissions. See [Permissions](#permissions) for details.
@@ -65,4 +65,4 @@ so you will have to copy/paste your messages manually from the previous Resource
 | `/cooldown setCooldown` | `/sortingadmin cooldown`
 | `/cooldown setActive` | `/sortingadmin cooldown active`
 
-* see [Commands](https://github.com/tom2208/ChestCleaner/wiki/New-Overview-Commands.md) for an Overview of all Commands.
+* see [Commands](https://github.com/tom2208/ChestCleaner/wiki/New-Overview-Commands) for an Overview of all Commands.
