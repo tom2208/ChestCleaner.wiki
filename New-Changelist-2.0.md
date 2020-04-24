@@ -38,7 +38,7 @@ so you will have to copy/paste your messages manually from the previous Resource
 * config commands without argument now show the current value instead of an error
 * new `/sortingadmin` command, replaces `/sortingconfig adminConfig`
 * merged `cooldown` command into new `/sortingadmin` command
-* new commands for [Categories](New-Categories.md)
+* new commands for [Categories](New-Categories)
 * the input for item names for the blacklist is now lowercase and tabcompletion is provided.
 * changed `/blacklist sorting` to `/blacklist stacking`
 
