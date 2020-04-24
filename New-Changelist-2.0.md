@@ -32,6 +32,8 @@ so you will have to copy/paste your messages manually from the previous Resource
 | - | chestcleaner.cmd.admin.*
 | - | chestcleaner.cmd.admin.cleaningitem.*
 
+* see [Permissions](New-Permissions.md) for an Overview of all Permissions.
+
 ## Commands
 * config commands without argument now show the current value instead of an error
 * new `/sortingadmin` command, replaces `/sortingconfig adminConfig`
@@ -63,3 +65,4 @@ so you will have to copy/paste your messages manually from the previous Resource
 | `/cooldown setCooldown` | `/sortingadmin cooldown`
 | `/cooldown setActive` | `/sortingadmin cooldown active`
 
+* see [Commands](New-Overview-Commands.md) for an Overview of all Commands.
