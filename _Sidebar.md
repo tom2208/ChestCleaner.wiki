@@ -1,0 +1,15 @@
+ChestCleaner 2.0
+* [Home](New-Home)
+* [Changelist 2.0](New-Changelist-2.0)
+* Features
+  * [Autorefill](New-Autorefill)
+  * [Autosort](New-Autosort)
+  * [Cleaning Item](New-Cleaningitem)
+  * [Clean Inventory Command](New-Command-Cleaninventory)
+  * [Sorting Categories](New-Categories)
+  * [Sorting Pattern](New-Pattern)
+  * [Sorting Cooldown](New-Cooldown)
+  * [Soring Admin](New-Administration)
+  * [Blacklist](New-Blacklist)
+* [Commands](New-Overview-Commands)
+* [Permissions](New-Permissions)
