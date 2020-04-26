@@ -17,6 +17,7 @@ so you will have to copy/paste your messages manually from the previous Resource
 
 | Old Permission | New Permission 
 | --- | ---
+| chestcleaner.timer.noeffect | chestcleaner.cooldown.immune
 | chestcleaner.cmd.blacklist | chestcleaner.cmd.admin.blacklist
 | chestcleaner.cmd.cleaningitem.setitem | chestcleaner.cmd.admin.cleaningitem.setitem
 | chestcleaner.cmd.cleaningitem.rename | chestcleaner.cmd.admin.cleaningitem.rename
@@ -24,7 +25,7 @@ so you will have to copy/paste your messages manually from the previous Resource
 | chestcleaner.cmd.cleaningitem.setactive | chestcleaner.cmd.admin.cleaningitem.setactive
 | chestcleaner.cmd.cleaningitem.setdurabilityloss | chestcleaner.cmd.admin.cleaningitem.setdurabilityloss
 | chestcleaner.cmd.cleaningitem.seteventdetectionmode | chestcleaner.cmd.admin.cleaningitem.setopenevent
-| chestcleaner.cmd.cooldown | chestcleaner.cmd.admin.cooldown
+| chestcleaner.cmd.timer | chestcleaner.cmd.admin.cooldown
 | chestcleaner.cmd.sorting.config.admincontrol | chestcleaner.cmd.admin.config
 | chestcleaner.cmd.sortingconfig.evaluator | chestcleaner.cmd.sortingconfig.categories
 | - | chestcleaner.autorefill.*
@@ -41,6 +42,7 @@ so you will have to copy/paste your messages manually from the previous Resource
 * new commands for [Categories](Categories-2.0)
 * the input for item names for the blacklist is now lowercase and tabcompletion is provided.
 * changed `/blacklist sorting` to `/blacklist stacking`
+* a lot of subcommands changed slightly, there is tabcompletion provided so it shouldn't be a problem
 
 | Old Command | New Command
 | --- | ---

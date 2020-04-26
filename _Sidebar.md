@@ -1,6 +1,7 @@
 ChestCleaner 2.0
 * [Home](Home-2.0)
 * [Changelist 2.0](Changelist-2.0)
+* [Migration Guide 2.0](Migration-Guide-2.0)
 * Features
   * [Autorefill](Autorefill-2.0)
   * [Autosort](Autosort-2.0)
