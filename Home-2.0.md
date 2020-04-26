@@ -60,4 +60,4 @@ Players with certain permissions may overwrite those defaults for themself. Thes
 
 **To reset the whole plugin configuration delete the ChestCleaner Folder.**
 
-For the actual default config.yml used, see: [config.yml](config.yml)
+For the actual default config.yml used, see: [config.yml](https://github.com/tom2208/ChestCleaner/blob/master/config.yml)
