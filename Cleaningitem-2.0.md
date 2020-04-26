@@ -70,8 +70,6 @@ Technically:
     * allow player to get a cleaningitem using the /cleaningitem get command
 * `chestcleaner.cmd.cleaningitem.give` 
     * allow player to give a player/all players a cleaningitem using the /cleaningitem give command
-    
-    
 * `chestcleaner.cmd.admin.cleaningitem.*` 
     * allow all changes to the cleaningitem and get & give commands
 * `chestcleaner.cmd.admin.cleaningitem.setitem` 
