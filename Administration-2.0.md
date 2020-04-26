@@ -8,17 +8,17 @@ ChestCleaner has server defaults for all configuration options.
 Players with certain permissions can overwrite some of these defaults for themself.
 These player settings will not affect the server defaults or other players.
 Following settings may be changed by players:
-* [autosort toggle](New-Autosort)
-* [pattern](New-Pattern)
-* [categories](New-Categories) (the category order, players can't add their own categories)
+* [autosort toggle](Autosort-2.0)
+* [pattern](Pattern-2.0)
+* [categories](Categories-2.0) (the category order, players can't add their own categories)
 
 Most of the default server settings can be changed using the `/sortingadmin` command, whereas the player settings can be changed using the `/sortingconfig` command.
 
 
 ## Commands
 This section is only for the `/sortingadmin` command. Also for the feature explanations, check the respective page.
-* Settings pertaining to the Cleaningitem can be changed using the [/cleaningitem](New-Cleaningitem) command.
-* The blacklist can be changed using the [/blacklist](New-Blacklist) command.
+* Settings pertaining to the Cleaningitem can be changed using the [/cleaningitem](Cleaningitem-2.0) command.
+* The blacklist can be changed using the [/blacklist](Blacklist-2.0) command.
 
 
 * `/sortingadmin autosort` 
@@ -38,7 +38,7 @@ This section is only for the `/sortingadmin` command. Also for the feature expla
 * `/sortingadmin categories getAsBook <name>` 
     * get a category as a book.
 * `/sortingadmin cooldown` 
-    * get the currently configured [cooldown](New-Cooldown) time for ther server.
+    * get the currently configured [cooldown](Cooldown-2.0) time for ther server.
 * `/sortingadmin cooldown <timeInMilliseconds>` 
     * Sets the cooldown time for the server. 
     It will affect every player who hasn't got the `chestcleaner.cooldown.immune` permission.

@@ -8,32 +8,32 @@ Welcome to the ChestCleaner wiki! Here you can find tutorials and explanations f
 ## Features
 Click on the titles for further details.
 
-### [Autorefill](New-Autorefill)
+### [Autorefill](Autorefill-2.0)
 You can get blocks and consumables automatically refilled in the hotbar or extra-slot.
 
-### [Cleaning Item](New-Cleaningitem)
+### [Cleaning Item](Cleaningitem-2.0)
 You can configure an Item to be used as cleaning item. When you hold that item and: 
 * `right-click` on a block with an inventory, that blocks inventory will get sorted.
 * `shift + right-click`, your Inventory gets sorted.
 
-Alternatively you can use the [/cleaninventory](New-Command-Cleaninventory) command
+Alternatively you can use the [/cleaninventory](Command-Cleaninventory-2.0) command
 
-### [Sorting Categories](New-Categories)
+### [Sorting Categories](Categories-2.0)
 Allow you to define how the items are sorted.
 
-### [Sorting Pattern](New-Pattern)
+### [Sorting Pattern](Pattern-2.0)
 Allows you to define how the items are put into the inventory slots after sorting.
 
-### [Sorting Cooldown](New-Cooldown)
+### [Sorting Cooldown](Cooldown-2.0)
 Set a time in milliseconds, which must expire before being able to sort an inventory again.
 
-### [Sorting Admin](New-Administration)
+### [Sorting Admin](Administration-2.0)
 Configure server defaults and allow players to overwrite them for themself.
 
-### [Autosort](New-Autosort)
+### [Autosort](Autosort-2.0)
 Automatically sort inventories when closing them. Doesn't work for the player inventory.
 
-### [Blacklist](New-Blacklist)
+### [Blacklist](Blacklist-2.0)
 Allow you to either define items that get ignored during stacking (eg for Stack Plugins), or define blocks whose inventories won't be sorted.
 
 ### Other Features
@@ -41,10 +41,10 @@ Allow you to either define items that get ignored during stacking (eg for Stack 
 
 If you have the `chestcleaner.update` permission and there is a new update for this plugin available, you will get a message saying so on joining the server.
 
-## [Permissions](New-Permissions)
+## [Permissions](Permissions-2.0)
 Overview of all permissions. Details are in the feature pages.
 
-## [Commands](New-Overview-Commands)
+## [Commands](Commands-2.0)
 Overview of all commands. Details are in the feature pages.
 
 ## Configuration

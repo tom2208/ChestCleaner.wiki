@@ -20,7 +20,7 @@ You can activate or deactivate the cleaningitem durabilityLoss using the cleanin
 When it is active, using the cleaningItem will reduce its durability, if it has one (eg a tool), or remove the item altogether if doesn't have durability, like paying with the item for sorting. 
 
 ### Disable
-You can disable the cleaningitem by setting the cleaningitem active toggle (in config.yml or with command). Then only [Autosorting](New-Autosort) and the [/cleaninventory](New-Command-Cleaninventory) command work for sorting.
+You can disable the cleaningitem by setting the cleaningitem active toggle (in config.yml or with command). Then only [Autosorting](Autosort-2.0) and the [/cleaninventory](Command-Cleaninventory-2.0) command work for sorting.
 
 ### openEvent
 There are two modes for the cleaningitem. Which mode is used is set by the cleaningitem.openEvent toggle.
