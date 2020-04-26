@@ -17,10 +17,8 @@ ChestCleaner 2.0
 
 ChestCleaner 1.7
 * [Home](Home)
-* Features
-  * [Autorefill](Autorefill-2.0)
-  * [Autosort](Autosort-2.0)
-  * [Cleaning Item](Cleaning-Item)
+* [Cleaning Item](Cleaning-Item)
+* Commands
   * [Command CleanInventory](Command--cleaninventory)
   * [Command Blacklist](Command-blacklist)
   * [Command CleaningItem](Command-cleaningitem)
