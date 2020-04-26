@@ -1,5 +1,5 @@
 ChestCleaner 2.0
-* [Home](Home-2.0)
+* [Home](Home)
 * [Changelist 2.0](Changelist-2.0)
 * [Migration Guide 2.0](Migration-Guide-2.0)
 * Features
@@ -17,7 +17,7 @@ ChestCleaner 2.0
 
 
 ChestCleaner 1.7
-* [Home](Home)
+* [Home](Home-1.7)
 * [Cleaning Item](Cleaning-Item)
 * Commands
   * [Command CleanInventory](Command--cleaninventory)
