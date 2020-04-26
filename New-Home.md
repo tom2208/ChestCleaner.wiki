@@ -1,0 +1,58 @@
+Welcome to the ChestCleaner wiki! Here you can find tutorials and explanations for all (if the wiki is finished) features of the plugin. **Here is the [Wiki for developers.](https://github.com/tom2208/ChestCleaner/wiki/For-Developers)**
+
+## Installation
+* Download the **ChestCleaner.jar** from spigot: https://www.spigotmc.org/resources/chestcleaner-sorting-plugin-api.40313/
+* Move the **ChestCleaner.jar** from your download folder into the plugin folder of your spigot server.
+* Start the server. If everything works you will see "_[ChestCleaner] Enabling ChestCleaner_"  without an error message in your console. 
+
+## Features
+Click on the titles for further details.
+
+### [Autorefill](New-Autorefill)
+You can get blocks and consumables automatically refilled in the hotbar or extra-slot.
+
+### [Cleaning Item](New-Cleaningitem)
+You can configure an Item to be used as cleaning item. When you hold that item and: 
+* `right-click` on a block with an inventory, that blocks inventory will get sorted.
+* `shift + right-click`, your Inventory gets sorted.
+
+Alternatively you can use the [/cleaninventory](New-Command-Cleaninventory) command
+
+### [Sorting Categories](New-Categories)
+Allow you to define how the items are sorted.
+
+### [Sorting Pattern](New-Pattern)
+Allows you to define how the items are put into the inventory slots after sorting.
+
+### [Sorting Cooldown](New-Cooldown)
+Set a time in milliseconds, which must expire before being able to sort an inventory again.
+
+### [Sorting Admin](New-Administration)
+Configure server defaults and allow players to overwrite them for themself.
+
+### [Autosort](New-Autosort)
+Automatically sort inventories when closing them. Doesn't work for the player inventory.
+
+### [Blacklist](New-Blacklist)
+Allow you to either define items that get ignored during stacking (eg for Stack Plugins), or define blocks whose inventories won't be sorted.
+
+### Other Features
+**Update Notification**
+
+If you have the `chestcleaner.update` permission and there is a new update for this plugin available, you will get a message saying so on joining the server.
+
+## [Permissions](New-Permissions)
+Overview of all permissions. Details are in the feature pages.
+
+## [Commands](New-Overview-Commands)
+Overview of all commands. Details are in the feature pages.
+
+## Configuration
+ChestCleaner can be configured by through the **config.yml** File in your server's **/plugins/ChestCleaner** Folder. 
+The Folder is created when you first start or reload your server with the ChestCleaner plugin installed.
+
+Players with certain permissions may overwrite those defaults for themself. These settings are stored in **playerdata.yml** file.
+
+**To reset the whole plugin configuration delete the ChestCleaner Folder.**
+
+For the actual default config.yml used, see: [config.yml](config.yml)

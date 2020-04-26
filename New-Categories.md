@@ -11,7 +11,7 @@
 * [Permissions](#permissions)
 * [Config](#config)
 ## Description
-Categories replace the old Evaluator. They define how the items get sorted.
+Categories replace the old Evaluator. They define how the items get sorted. In other words, which item comes before another item.
 Categories can be configured and added by the user to make a custom sorting system.
 There is a default Category Order for the server and the each player can also override the order for themself, if they have the correct permission.
 
@@ -108,17 +108,18 @@ Note that only configurable Categories (WordCategories, ListCategories, MasterCa
     The player can use the default Categories defined in config.yml. The players category order will be saved in playerdata.yml
 
 * `chestcleaner.cmd.admin.config` 
-    * allow player to set the default server category order, defined in config.yml. 
+    * allow player to set the default server category order and add new categories, defined in config.yml. 
     This will apply to all players who haven't set their own category order.
 
 ## Config
 
-config.yml
+* configurable categories and the default category order are saved/configured in config.yml
 ```
-categories:
-  order:
+default:
+  categories:
     - AlphaBackAsc
     - IsBlock
+categories:
   words:
     - ==: WordCategory
       name: StoneWord
@@ -144,4 +145,12 @@ categories:
       list:
         - StoneList
         - StoneWord
+```
+
+* the player patterns are saved/configured in playerdata.yml
+```
+<player id>:
+    categories:
+      - AlphaBackAsc
+      - IsBlock
 ```

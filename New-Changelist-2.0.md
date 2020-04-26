@@ -1,4 +1,4 @@
-* Replaced the Evaluator with [Categories](https://github.com/tom2208/ChestCleaner/wiki/New-Categories)
+* Replaced the Evaluator with [Categories](New-Categories)
 * changed all the message keys. New Files will be created for each new ChestCleaner version,
 so you will have to copy/paste your messages manually from the previous Resource Files.
 * Changed/Added Permissions. See [Permissions](#permissions) for details.
@@ -23,7 +23,7 @@ so you will have to copy/paste your messages manually from the previous Resource
 | chestcleaner.cmd.cleaningitem.setlore | chestcleaner.cmd.admin.cleaningitem.setlore
 | chestcleaner.cmd.cleaningitem.setactive | chestcleaner.cmd.admin.cleaningitem.setactive
 | chestcleaner.cmd.cleaningitem.setdurabilityloss | chestcleaner.cmd.admin.cleaningitem.setdurabilityloss
-| chestcleaner.cmd.cleaningitem.seteventdetectionmode | chestcleaner.cmd.admin.cleaningitem.seteventdetectionmode
+| chestcleaner.cmd.cleaningitem.seteventdetectionmode | chestcleaner.cmd.admin.cleaningitem.setopenevent
 | chestcleaner.cmd.cooldown | chestcleaner.cmd.admin.cooldown
 | chestcleaner.cmd.sorting.config.admincontrol | chestcleaner.cmd.admin.config
 | chestcleaner.cmd.sortingconfig.evaluator | chestcleaner.cmd.sortingconfig.categories
@@ -32,7 +32,7 @@ so you will have to copy/paste your messages manually from the previous Resource
 | - | chestcleaner.cmd.admin.*
 | - | chestcleaner.cmd.admin.cleaningitem.*
 
-* see [Permissions](https://github.com/tom2208/ChestCleaner/wiki/New-Permissions) for an Overview of all Permissions.
+* see [Permissions](New-Permissions) for an Overview of all Permissions.
 
 ## Commands
 * config commands without argument now show the current value instead of an error
@@ -52,7 +52,7 @@ so you will have to copy/paste your messages manually from the previous Resource
 | `/cleaningitem setLore` | `/cleaningitem lore`
 | `/cleaningitem setActive` | `/cleaningitem active`
 | `/cleaningitem setDurabilityLoss` | `/cleaningitem durabilityLoss`
-| `/cleaningitem setEventDetectionMode` | `/cleaningitem eventDetectionMode`
+| `/cleaningitem setEventDetectionMode` | `/cleaningitem openEvent`
 | `/sortingconfig setAutoSort` | `/sortingadmin autosort`
 | `/sortingconfig evaluator` | `/sortingadmin categories set`
 | - | `/sortingconfig categories list`
@@ -65,4 +65,4 @@ so you will have to copy/paste your messages manually from the previous Resource
 | `/cooldown setCooldown` | `/sortingadmin cooldown`
 | `/cooldown setActive` | `/sortingadmin cooldown active`
 
-* see [Commands](https://github.com/tom2208/ChestCleaner/wiki/New-Overview-Commands) for an Overview of all Commands.
+* see [Commands](New-Overview-Commands) for an Overview of all Commands.

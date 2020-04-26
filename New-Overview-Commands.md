@@ -25,8 +25,8 @@ This is a quick overview of all Commands for ChestCleaner.
 | `/cleaningitem active <true/false>` | set the value for the cleaningitem active toggle
 | `/cleaningitem durabilityLoss` | get the durabilityLoss active toggle
 | `/cleaningitem durabilityLoss <true/false>` | set the durabilityLoss active toggle
-| `/cleaningitem eventDetectionMode` | get the eventDetectionMode active toggle
-| `/cleaningitem eventDetectionMode <true/false>` | set the eventDetectionMode active toggle
+| `/cleaningitem openEvent` | get the openEvent active toggle
+| `/cleaningitem openEvent <true/false>` | set the openEvent active toggle
 
 **blacklist**
 

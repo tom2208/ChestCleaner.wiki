@@ -28,5 +28,5 @@ This is a quick overview of all Permissions for ChestCleaner.
 | `chestcleaner.cmd.admin.cleaningitem.setlore` | whether the player can use the /cleaningitem lore command
 | `chestcleaner.cmd.admin.cleaningitem.setactive` | whether the player can use the /cleaningitem active command
 | `chestcleaner.cmd.admin.cleaningitem.setdurabilityloss` | whether the player can use the /cleaningitem durabilityLoss command
-| `chestcleaner.cmd.admin.cleaningitem.seteventdetectionmode` | whether the player can use the /cleaningitem eventDetectionMode command
+| `chestcleaner.cmd.admin.cleaningitem.setopenevent` | whether the player can use the /cleaningitem openEvent command
 
