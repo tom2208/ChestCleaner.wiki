@@ -15,7 +15,9 @@ See [Changelist 2.0](Changelist-2.0) for changes.
 Now you can add the new ChestCleaner jar to the plugins folder, to generate the new `config.yml`
 
 ## 3. new config.yml
-Notice how the structure changed a bit. 
+Notice how the structure changed a bit.
+* the default value for  `openEvent` changed from **false** to **true**. See [here](https://github.com/tom2208/ChestCleaner/wiki/Cleaningitem-2.0#openevent) what that means.
+
 
 ### 3.1 Strings
 The Strings have been relocated into their own file, which is language specific. 
