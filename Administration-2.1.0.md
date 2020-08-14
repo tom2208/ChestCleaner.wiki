@@ -66,65 +66,88 @@ Only Server OPs have these permissions by default.
 ## Config
 * the server defaults are saved/configured in config.yml
 ```
+updateMessage: true
+locale:
+  lang: en
+  country: GB
 default:
-  autosort: true
+  autosort: false
   pattern: LEFT_TO_RIGHT_TOP_TO_BOTTOM
   categories:
-  - AlphaAsc
-  - IsBlock
+    - AlphaBackAsc
+    - IsBlock
+  autorefill:
+    breakables: true
+  sorting:
+    notification: true
+    sound: true
+  refill:
+    blocks: true
+    consumables: true
+    breakables: true
 cleaningItem:
   active: true
   durability: true
-  openEvent: false
+  openEvent: true
   item:
     ==: org.bukkit.inventory.ItemStack
     v: 2230
-    type: IRON_AXE
-    meta:
-      ==: ItemMeta
-      meta-type: UNSPECIFIC
-      display-name: ยง1asd
-      lore:
-      - example lore
+    type: IRON_HOE
 cooldown:
   active: true
   time: 5000
 blacklist:
   stacking:
-  - air
+    - air
   inventory:
-  - furnace
+    - furnace
 
 # Changeable through books
 categories:
   words:
-  - ==: WordCategory
-    name: StoneWord
-    word: stone
-  - ==: WordCategory
-    name: StairWord
-    word: stairs
+    - ==: WordCategory
+      name: StoneWord
+      word: stone
+    - ==: WordCategory
+      name: StairWord
+      word: stair
+    - ==: WordCategory
+      name: SlabWord
+      word: slab
+    - ==: WordCategory
+      name: CarpetWord
+      word: carpet
   lists:
-  - ==: ListCategory
-    name: StoneList
-    list:
-    - stone
-    - stone_bricks
+    - ==: ListCategory
+      name: StoneList
+      list:
+        - stone
+        - stone_bricks
+        - mossy_stone_bricks
+        - cracked_stone_bricks
+        - chiseled_stone_bricks
+        - smooth_stone
+        - granite
+        - polished_granite
+        - diorite
+        - polished_diorite
+        - andesite
+        - polished_andesite
+        - gravel
+    - ==: ListCategory
+      name: DirtList
+      list:
+        - dirt
+        - grass_block
+        - grass_path
+        - coarse_dirt
+        - podzol
+        - mycelium
   master:
-  - ==: MasterCategory
-    name: StoneMaster
-    list:
-    - StoneList
-    - StoneWord
-```
-    
-* the player settings are saved/configured in playerdata.yml
-```
-<player id>:
-  autosort: false
-  pattern: LEFT_TO_RIGHT_TOP_TO_BOTTOM
-  categories:
-  - AlphaBackAsc
-  - IsBlock
+    - ==: MasterCategory
+      name: StoneMaster
+      list:
+        - StoneList
+        - StoneWord
 ```
 
