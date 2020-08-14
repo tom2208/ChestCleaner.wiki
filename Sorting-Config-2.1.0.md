@@ -17,8 +17,13 @@ This command lets the user make his individual configurations. This configuratio
 | Permission |  Description  |
 |----------|:-------------:|
 | `chestcleaner.cmd.sortingconfig.*` | parent permission for sortingconfig |
-| `chestcleaner.cmd.sortingconfig.categories` | allow player to override the category order for themself using the /sortingconfig categories command |
-| `chestcleaner.cmd.sortingconfig.setautosort` | allow player to override the autosort toggle for themself using the /sortingconfig autosort command |
-| `chestcleaner.cmd.sortingconfig.setchatnotification` | allow player to toggle the chat sorting notification. |
-| `chestcleaner.cmd.sortingconfig.setsortingsound` | allow player to toggle the sorting sound |
-| `cmd.sortingconfig.reset` | allow player to reset her/his configuration |
+| `chestcleaner.cmd.sortingconfig.categories` | allow a player to override the category order for themself using the /sortingconfig categories command |
+| `chestcleaner.cmd.sortingconfig.setautosort` | allow a player to override the autosort toggle for themself using the /sortingconfig autosort command |
+| `chestcleaner.cmd.sortingconfig.setchatnotification` | allow a player to toggle the chat sorting notification. |
+| `chestcleaner.cmd.sortingconfig.setsortingsound` | allow a player to toggle the sorting sound |
+| `cmd.sortingconfig.reset` | allow a player to reset her/his configuration |
+| `chestcleaner.cmd.sortingconfig.pattern` | allow player to override the sorting pattern for themself using the /sortingconfig pattern command |
+| `chestcleaner.cmd.sortingconfig.refill.blocks` | allow a player to configure the autorefill of blocks. |
+| `chestcleaner.cmd.sortingconfig.refill.breakables` | allow a player to configure the autorefill of breakbales. |
+| `chestcleaner.cmd.sortingconfig.refill.consumables` |  allow a player to configure the autorefill of consumables. |
+| `chestcleaner.cmd.sortingconfig.refill.*` | allow a player to configure all autorefills. |
