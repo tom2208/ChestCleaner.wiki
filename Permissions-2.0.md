@@ -17,7 +17,9 @@ This is a quick overview of all Permissions for ChestCleaner.
 | `chestcleaner.cmd.sortingconfig.setautosort` | allow player to override the autosort toggle for themself using the /sortingconfig autosort command
 | `chestcleaner.cmd.cleaningitem.get` | allow player to get a cleaningitem using the /cleaningitem get command
 | `chestcleaner.cmd.cleaningitem.give` | allow player to give a player/all players a cleaningitem using the /cleaningitem give command
-| `chestcleaner.cmd.cleaninventory` | allow player to use the /cleaninventory command
+| `chestcleaner.cmd.cleaninventory.sort` | allow player to use the /cleaninventory command
+| `chestcleaner.cmd.cleaninventory.own` | allow player to use the /cleaninventory own command
+| `chestcleaner.cmd.cleaninventory.others` | allow player to use the /cleaninventory <player> command
 | `chestcleaner.cmd.admin.*` | allow all changes to the defaults
 | `chestcleaner.cmd.admin.config` | whether the player can use the /sortingadmin command
 | `chestcleaner.cmd.admin.cooldown` | whether the player can use the /sortingadmin cooldown command
