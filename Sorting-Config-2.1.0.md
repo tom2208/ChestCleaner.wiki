@@ -1,2 +1,7 @@
 ## Description
-This command lets the user make his individual configurations. This configurations overrides the server defaults you can configure with the [adminconfig](https://github.com/tom2208/ChestCleaner/wiki/Administration-2.1.0) command.
+This command lets the user make his individual configurations. This configurations overrides the server defaults you can configure with the `/sortingconfig` command (for more read [administration](Administration-2.1.0)).
+
+## Commands
+| Command  |  Description  |
+|----------|:-------------:|
+| `/sortingconfig autosort <true/false>` |  Overrides the autosort activitys server default for the executing player |
