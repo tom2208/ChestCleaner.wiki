@@ -53,6 +53,12 @@ This is a quick overview of all Commands for ChestCleaner.
 | `/sortingconfig categories set <name,name,name,..>` | set the category order for the player
 | `/sortingconfig autosort` | get the autosort toggle for the player
 | `/sortingconfig autosort <true/false>` | set the autosort toggle for player
+| `/sortingconfig chatNotification <true/false>` | activates or deactivates the sorting notification for the player
+| `/sortingconfig sortingSound <true/false>` | activates or deactivates the sorting sound for the player
+| `/sortingconfig reset` | resets the configuration of the player
+| `/sortingconfig refill blocks <true/false>` | activates or deactivates the auto blocks refill for the player
+| `/sortingconfig refill consumables <true/false>` | activates or deactivates the auto consumables refill for the player
+| `/sortingconfig refill breakables <true/false>` | activates or deactivates the auto breakables refill for the player
 
 **sortingadmin**
 
