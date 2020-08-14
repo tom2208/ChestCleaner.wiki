@@ -7,13 +7,13 @@ ChestCleaner 2.1.0
   * [Autosort](Autosort-2.1.0)
   * [Cleaning Item](Cleaningitem-2.1.0)
   * [Clean Inventory Command](Command-Cleaninventory-2.1.0)
-  * [Sorting Categories](Categories-2.0)
-  * [Sorting Pattern](Pattern-2.0)
-  * [Sorting Cooldown](Cooldown-2.0)
-  * [Soring Admin](Administration-2.0)
-  * [Blacklist](Blacklist-2.0)
-* [Commands](Commands-2.0)
-* [Permissions](Permissions-2.0)
+  * [Sorting Categories](Categories-2.1.0)
+  * [Sorting Pattern](Pattern-2.1.0)
+  * [Sorting Cooldown](Cooldown-2.1.0)
+  * [Soring Admin](Administration-2.1.0)
+  * [Blacklist](Blacklist-2.1.0)
+* [Commands](Commands-2.1.0)
+* [Permissions](Permissions-2.1.0)
 
 
 ChestCleaner 1.7
