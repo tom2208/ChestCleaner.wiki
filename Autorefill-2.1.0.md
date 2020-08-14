@@ -18,9 +18,11 @@ By default all players have these permissions.
 ## Config
 * the refill settings are saved/configured in config.yml and are valid for all players on the server. Players can not overwrite it. This is handled with permissions
 ```
-refill:
-  blocks: true
-  consumables: true
+default:
+  refill:
+    blocks: true
+    consumables: true
+    breakables: true
 ```
     
 
