@@ -7,5 +7,7 @@ This command lets the user make his individual configurations. This configuratio
 | `/sortingconfig autosort <true/false>` |  Overrides the autosort activitys server default for the executing player |
 | `/sortingconfig categories <...>` | Configures and overrides the categories for the executing player. For more click here: [Categories](Categories-2.1.0)|
 | `/sortingconfig chatNotification <true/false>` | Overrides the sorting notifiaction activitys server default for the executing player |
-| `/sortingadmin refill <blocks/consumables/breakables> <true/false>` | activates or deactivates the autorefill for blocks/consumables/breakables by overwriting the server default for the executing player|
-| `/sortingadmin refill <true/false>` | activates or deactivates the autorefill for blocks and consumables and breakables by overwriting the server default for the executing player|
+| `/sortingconfig refill <blocks/consumables/breakables> <true/false>` | activates or deactivates the autorefill for blocks/consumables/breakables by overwriting the server default for the executing player|
+| `/sortingconfig refill <true/false>` | activates or deactivates the autorefill for blocks and consumables and breakables by overwriting the server default for the executing player|
+| `/sortingconfig refill` | resets the configuration of the execution player |
+| `/sortingcondig sortingSound <true/false>` | Overrides the sorting sound activitys server default for the executing player |
