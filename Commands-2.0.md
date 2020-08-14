@@ -7,6 +7,8 @@ This is a quick overview of all Commands for ChestCleaner.
 | Command | Description |
 | --- | --- |
 | `/cleaninventory` | clean the block the player is looking at (12 block radius)
+| `/cleaninventory own´ | clean your own inventory
+| `/cleaninventory <player>´ | clean the inventory of a player
 | `/cleaninventory <x> <y> <z>` | clean the block at the location
 | `/cleaninventory <x> <y> <z> <world>` | clean the block at the location in the world
 
