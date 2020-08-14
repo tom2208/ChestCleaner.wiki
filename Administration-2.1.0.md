@@ -62,6 +62,7 @@ Only Server OPs have these permissions by default.
     * allow player to change both blacklists for the server.
 * `chestcleaner.cmd.admin.cleaningitem.*` 
     * allow all changes to the cleaningitem and get & give commands
+* ``
 
 ## Config
 * the server defaults are saved/configured in config.yml
