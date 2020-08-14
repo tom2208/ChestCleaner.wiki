@@ -5,3 +5,4 @@ This command lets the user make his individual configurations. This configuratio
 | Command  |  Description  |
 |----------|:-------------:|
 | `/sortingconfig autosort <true/false>` |  Overrides the autosort activitys server default for the executing player |
+| `/sortingconfig categories <...>` | Configures and overrides the categories for the executing player. For more click here: [Categories](Categories-2.1.0)|
