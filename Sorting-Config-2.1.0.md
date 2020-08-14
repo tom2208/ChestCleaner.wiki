@@ -12,3 +12,13 @@ This command lets the user make his individual configurations. This configuratio
 | `/sortingconfig refill <true/false>` | activates or deactivates the autorefill for blocks and consumables and breakables by overwriting the server default for the executing player|
 | `/sortingconfig refill` | resets the configuration of the execution player |
 | `/sortingcondig sortingSound <true/false>` | Overrides the sorting sound activitys server default for the executing player |
+
+## Permissions
+| Permission |  Description  |
+|----------|:-------------:|
+| `chestcleaner.cmd.sortingconfig.*` | parent permission for sortingconfig |
+| `chestcleaner.cmd.sortingconfig.categories` | allow player to override the category order for themself using the /sortingconfig categories command |
+| `chestcleaner.cmd.sortingconfig.setautosort` | allow player to override the autosort toggle for themself using the /sortingconfig autosort command |
+| `chestcleaner.cmd.sortingconfig.setchatnotification` | allow player to toggle the chat sorting notification. |
+| `chestcleaner.cmd.sortingconfig.setsortingsound` | allow player to toggle the sorting sound |
+| `cmd.sortingconfig.reset` | allow player to reset her/his configuration |
