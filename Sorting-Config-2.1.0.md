@@ -1,1 +1,2 @@
-Test
+## Description
+This command lets the user make his individual configurations. This configurations overrides the server defaults you can configure with the [adminconfig](https://github.com/tom2208/ChestCleaner/wiki/Administration-2.1.0) command.
