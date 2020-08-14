@@ -7,6 +7,7 @@ This is a quick overview of all Permissions for ChestCleaner.
 | `chestcleaner.autorefill.*` | allow all autorefills
 | `chestcleaner.autorefill.blocks` | allows the player to automatically get blocks refilled in the hotbar
 | `chestcleaner.autorefill.consumables` | allows the player to automatically get blocks refilled in the hotbar
+| `chestcleaner.autorefill.brokenitems` | allows the player to automatically get breakables refilled in the hotbar
 | `chestcleaner.cleaningitem.use` | allows the player to sort inventories of blocks
 | `chestcleaner.cleaningitem.use.owninventory` | allows the player to sort their own inventory
 | `chestcleaner.cooldown.immune` | whether the player is unaffected by the cooldown
