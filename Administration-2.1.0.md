@@ -8,9 +8,9 @@ ChestCleaner has server defaults for all configuration options.
 Players with certain permissions can overwrite some of these defaults for themself.
 These player settings will not affect the server defaults or other players.
 Following settings may be changed by players:
-* [autosort toggle](Autosort-2.0)
-* [pattern](Pattern-2.0)
-* [categories](Categories-2.0) (the category order, players can't add their own categories)
+* [autosort toggle](Autosort-2.1.0)
+* [pattern](Pattern-2.1.0)
+* [categories](Categories-2.1.0) (the category order, players can't add their own categories)
 
 Most of the default server settings can be changed using the `/sortingadmin` command, whereas the player settings can be changed using the `/sortingconfig` command.
 
