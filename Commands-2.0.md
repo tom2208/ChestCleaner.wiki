@@ -76,3 +76,6 @@ This is a quick overview of all Commands for ChestCleaner.
 | `/sortingadmin cooldown set <int>` | set the sorting cooldown time
 | `/sortingadmin cooldown active` | get the cooldown active toggle
 | `/sortingadmin cooldown active <true/false>` | set the cooldown active toggle
+| `/sortingadmin refill blocks <true/false>` | sets the default for the auto blocks refill.
+| `/sortingadmin refill consumables <true/false>` | sets the default for the consumables refill.
+| `/sortingadmin refill breakables <true/false>` | sets the default for the auto breakables refill.
