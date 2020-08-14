@@ -1,12 +1,12 @@
-ChestCleaner 2.0
+ChestCleaner 2.1.0
 * [Home](Home)
 * [Changelist 2.0](Changelist-2.0)
 * [Migration Guide 2.0](Migration-Guide-2.0)
 * Features
-  * [Autorefill](Autorefill-2.1)
-  * [Autosort](Autosort-2.1)
-  * [Cleaning Item](Cleaningitem-2.1)
-  * [Clean Inventory Command](Command-Cleaninventory-2.1)
+  * [Autorefill](Autorefill-2.1.0)
+  * [Autosort](Autosort-2.1.0)
+  * [Cleaning Item](Cleaningitem-2.1.0)
+  * [Clean Inventory Command](Command-Cleaninventory-2.1.0)
   * [Sorting Categories](Categories-2.0)
   * [Sorting Pattern](Pattern-2.0)
   * [Sorting Cooldown](Cooldown-2.0)
