@@ -10,7 +10,7 @@ ChestCleaner 2.1.0
   * [Sorting Categories](Categories-2.1.0)
   * [Sorting Pattern](Pattern-2.1.0)
   * [Sorting Cooldown](Cooldown-2.1.0)
-  * [Soring Admin](Administration-2.1.0)
+  * [Sorting Admin](Administration-2.1.0)
   * [Blacklist](Blacklist-2.1.0)
 * [Commands](Commands-2.1.0)
 * [Permissions](Permissions-2.1.0)
