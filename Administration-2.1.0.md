@@ -45,10 +45,17 @@ This section is only for the `/sortingadmin` command. Also for the feature expla
 * `/sortingadmin cooldown active` 
     * get if the cooldown is currently active for the server.
 * `/sortingadmin cooldown active <true/false>` 
-    * activates or deactivates to cooldown for the server. 
+    * activates or deactivates the default of  the sorting cooldown for the server. 
     It will affect every player who hasn't got the `chestcleaner.cooldown.immune` permission.
+* `/sortingadmin chatNotification <true/false>`
+    * activates or deactivates the default chat notification for sorting.
+* `/sortingadmin sortingSound <true/false>`
+    * activates or deactivates the default sorting sound.
+* `/sortingadmin refill <blocks/consumables/breakables> <true/false>`
+    * activates or deactivates the autorefill for blocks/consumables/breakables.
+* `/sortingadmin refill <true/false>`
+    * activates or deactivates the autorefill for blocks and consumables and breakables.
 
-    
 ## Permissions
 Only Server OPs have these permissions by default.
 
