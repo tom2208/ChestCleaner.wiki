@@ -101,6 +101,8 @@ Note that only configurable Categories (WordCategories, ListCategories, MasterCa
     * add a category from the book in hand. see [Books](#books)
 * `/sortingadmin categories getAsBook <name>` 
     * get a category as a book. see [Books](#books)
+* `/sortingadmin categories remove <name>` 
+    * removes a category that is removable.
 
 ## Permissions
 * `chestcleaner.cmd.sortingconfig.categories` 
