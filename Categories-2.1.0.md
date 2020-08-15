@@ -17,7 +17,7 @@ There is a default Category Order for the server and the each player can also ov
 
 Categories work internally by sequentially subdividing the inventory into smaller parts. The resulting parts of the first category are fed into the second category, those parts into the third, and so on. The new part is always put infront of the part it was separated from. 
 
-A Category mustn't necessarily create a new part. If no item matches, nothing will happen. Additionally some Built-In Categories (eg. all Alpha* Categories) and all MasterCategories do not create new parts, but only rearrange the items within existing parts.
+A Category must not necessarily create a new part. If no item matches, nothing will happen. Additionally some Built-In Categories (eg. all Alpha* Categories) and all MasterCategories do not create new parts, but only rearrange the items within existing parts.
 
 See the examples for a visual explanation.
 
