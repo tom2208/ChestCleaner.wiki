@@ -33,7 +33,7 @@ The Configurable Categories are stored in the config.yml and may be configured (
   * MasterCategory
 
 ### Built-in Categories
-don't create new parts:
+doesn't create new parts:
 
 | Name | Description 
 | --- | ---
