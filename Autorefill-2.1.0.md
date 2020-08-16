@@ -20,13 +20,13 @@ You can get blocks, breakables and consumables automatically refilled in the hot
 ## Permissions
 By default all players have these permissions.
 * `chestcleaner.autorefill.blocks` 
-    * allow player to get blocks refilled.
+    * allow a player to get blocks refilled.
 * `chestcleaner.autorefill.consumables` 
-    * allow player to get consumables refilled. (like food)
+    * allow a player to get consumables refilled. (like food)
 * `chestcleaner.autorefill.brokenitems` 
-    * allow player to get breakables refilled. (like tools)
+    * allow a player to get breakables refilled. (like tools)
 * `chestcleaner.autorefill.*` 
-    * allow player to get blocks and consumables refilled.
+    * allow a player to get blocks, consumables and breakables refilled.
 
 ## Config
 * the refill settings are saved/configured in config.yml and are valid for all players on the server. Players can not overwrite it. This is handled with permissions
