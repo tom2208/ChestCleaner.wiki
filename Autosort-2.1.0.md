@@ -8,6 +8,7 @@ This feature allows you to automatically sort an inventory when you close it (cl
 
 There is a default autosort toggle for the server, but with the correct permission, players may overwrite the autosort toggle for themself.
 
+![Autosorting a Inventory](https://github.com/tom2208/ChestCleaner/blob/master/gifs/autosort.gif)
 
 ## Commands
 * `/sortingconfig autosort` 
