@@ -19,6 +19,10 @@ When you change the item's name or lore, the previous cleaningitems will not wor
 You can activate or deactivate the cleaningitem durabilityLoss using the cleaningitem durabilityLoss toggle. 
 When it is active, using the cleaningItem will reduce its durability, if it has one (eg a tool), or remove the item altogether if doesn't have durability, like paying with the item for sorting. 
 
+**On the left sorting with an stackable item, on the right with a tool (durabilityLoss=true)**
+
+![Sorting With Item](https://github.com/tom2208/ChestCleaner/blob/master/gifs/cleaningitem_item_sorting.gif) ![Sorting With Tool](https://github.com/tom2208/ChestCleaner/blob/master/gifs/cleaningitem_tool_sorting.gif)
+
 ### Disable
 You can disable the cleaningitem by setting the cleaningitem active toggle (in config.yml or with command). Then only [Autosorting](Autosort-2.0) and the [/cleaninventory](Command-Cleaninventory-2.0) command work for sorting.
 
