@@ -10,7 +10,11 @@ You can configure an Item to be used as cleaning item. When you hold that item a
 
 The cleaningitem is configured for the whole server. 
 You can select a craftable or stackable item for your cleaning item. If you do so players can craft their items themself, using sources to "pay" for the sorting, like the gold for the golden hoe.
-If you pick a craftable item for example a gold nugget, then the item gets removed from your inventory, like you're "paying" an item, in this example a gold nugget.
+If you pick a stackabale item for example a gold nugget, then the item gets removed from your inventory, like you're "paying" an item, in this example a gold nugget.
+
+**SHIFT + RIGHT CLICK to sort own inventory**
+
+![Sorting Own Inventory ](https://github.com/tom2208/ChestCleaner/blob/master/gifs/cleaningitem_sort_own_inventory.gif)
 
 ### Properties
 When you change the item's name or lore, the previous cleaningitems will not work anymore. For example, first you have iron_hoe as cleaningitem. Every iron_hoe works as cleaningitem. Then you give it a name, like "mycleaningtool". Now all iron_hoes that don't have that name will not work anymore.
