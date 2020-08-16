@@ -3,15 +3,28 @@
 * [Config](#config)
 
 ## Description
-You can get blocks and consumables automatically refilled in the hotbar or extra-slot. This can be configured in the config.yml and will be active/inactive for the whole server. If it is active, you can deny people this feature by revoking the `chestcleaner.autorefill.blocks` and/or `chestcleaner.autorefill.consumables` permission for that player.
+You can get blocks, breakables and consumables automatically refilled in the hotbar or extra-slot. This can be configured in the config.yml or with commands [for the whole server](Administration-2.1.0#commands) or [individual](Sorting-Config-2.1.0#commands).
 
+**Refilling your blocks automatically**
+
+![Block Refill](https://github.com/tom2208/ChestCleaner/blob/master/gifs/block_refill.gif)
+
+**Refilling your breakables (like tools) automatically**
+
+![Breakables Refill](https://github.com/tom2208/ChestCleaner/blob/master/gifs/breakable_refill.gif)
+
+**Refilling your consumables (like food) automatically**
+
+![Consumables Refill](https://github.com/tom2208/ChestCleaner/blob/master/gifs/consumable_refill.gif)
 
 ## Permissions
 By default all players have these permissions.
 * `chestcleaner.autorefill.blocks` 
     * allow player to get blocks refilled.
 * `chestcleaner.autorefill.consumables` 
-    * allow player to get consumables refilled.
+    * allow player to get consumables refilled. (like food)
+* `chestcleaner.autorefill.brokenitems` 
+    * allow player to get breakables refilled. (like tools)
 * `chestcleaner.autorefill.*` 
     * allow player to get blocks and consumables refilled.
 
