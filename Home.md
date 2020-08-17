@@ -12,6 +12,9 @@ when migrating to version 2.0. A lot of things have changed, that is why it is a
 * Start the server. If everything works you will see "_[ChestCleaner] Enabling ChestCleaner_"  without an error message in your console. 
 
 ## Features
+
+![Sorting Example](https://github.com/tom2208/ChestCleaner/blob/master/gifs/sorting.gif)
+
 Click on the titles for further details.
 
 ### [Autorefill](Autorefill-2.0)
