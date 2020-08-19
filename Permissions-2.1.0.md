@@ -20,9 +20,9 @@ This is a quick overview of all Permissions for ChestCleaner.
 | `chestcleaner.cmd.cleaningitem.give` | allow player to give a player/all players a cleaningitem using the /cleaningitem give command
 | `chestcleaner.cmd.sortingconfig.setchatnotification` | allow player to toggle the chat sorting notification.
 | `chestcleaner.cmd.sortingconfig.setsortingsound` | allow player to toggle the sorting sound.
-| `chestcleaner.cmd.sortingconfig.reset` | allow player to reset her/his configuration.
-| `chestcleaner.cmd.cleaninventory.sort` | allow player to use the /cleaninventory command
-| `chestcleaner.cmd.cleaninventory.own` | allow player to use the /cleaninventory own command
+| `chestcleaner.cmd.sortingconfig.reset` | allow a player to reset her/his configuration.
+| `chestcleaner.cmd.cleaninventory.sort` | allow a player to use the /cleaninventory command
+| `chestcleaner.cmd.cleaninventory.own` | allow a player to use the /cleaninventory own command
 | `chestcleaner.cmd.cleaninventory.others` | allow player to use the /cleaninventory <player> command
 | `chestcleaner.cmd.admin.*` | allow all changes to the defaults
 | `chestcleaner.cmd.admin.config` | whether the player can use the /sortingadmin command
