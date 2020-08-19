@@ -21,6 +21,8 @@ A Category must not necessarily create a new part. If no item matches, nothing w
 
 See the examples for a visual explanation.
 
+Explanation Video for the Sorting Alorithm Configuration: https://youtu.be/zBcVTeyODVQ
+
 ## Types
 There are different Types of Categories. We differentiate between Built-in Categories and Configurable Categories. 
 The Built-in Categories can not be changed, only used in the category order definition. 
