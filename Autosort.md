@@ -4,7 +4,7 @@
 * [Config](#config)
 
 ## Description
-This feature allows you to automatically sort an inventory when you close it (click "e" or "esc"). It uses the Players [Categories](Categories-2.0) and [Pattern](Pattern-2.0) and falls back to the server defaults if the player hasn't overwritten them. 
+This feature allows you to automatically sort an inventory when you close it (click "e" or "esc"). It uses the Players [Categories](Categories) and [Pattern](Pattern) and falls back to the server defaults if the player hasn't overwritten them. 
 
 There is a default autosort toggle for the server, but with the correct permission, players may overwrite the autosort toggle for themself.
 
