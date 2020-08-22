@@ -17,7 +17,7 @@ when migrating to version 2.0. A lot of things have changed, that is why it is a
 
 Click on the titles for further details.
 
-### [Autorefill](Autorefill-2.1.0)
+### [Autorefill](Autorefill)
 You can get blocks and consumables automatically refilled in the hotbar or extra-slot.
 
 ### [Cleaning Item](Cleaningitem-2.1.0)
@@ -27,16 +27,16 @@ You can configure an Item to be used as cleaning item. When you hold that item a
 
 Alternatively you can use the [/cleaninventory](Command-Cleaninventory-2.0) command
 
-### [Sorting Categories](Categories-2.1.0)
+### [Sorting Categories](Categories)
 Allow you to define how the items are sorted.
 
-### [Sorting Pattern](Pattern-2.1.0)
+### [Sorting Pattern](Pattern)
 Allows you to define how the items are put into the inventory slots after sorting.
 
-### [Sorting Cooldown](Cooldown-2.1.0)
+### [Sorting Cooldown](Cooldown)
 Set a time in milliseconds, which must expire before being able to sort an inventory again.
 
-### [Sorting Admin](Administration-2.1.0)
+### [Sorting Admin](Administration)
 Configure server defaults and allow players to overwrite them for themself.
 
 ### [Autosort](Autosort-2.1.0)
