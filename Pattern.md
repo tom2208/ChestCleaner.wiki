@@ -5,7 +5,7 @@
 * [Config](#config)
 
 ## Description
-The sorting pattern is the way the sorted items (sorted by the [Categories](Categories-2.0)) are put into the inventory. 
+The sorting pattern is the way the sorted items (sorted by the [Categories](Categories)) are put into the inventory. 
 The images give a visual explanation, which explains it a lot better.
 
 There is a default pattern for the server, but with the correct permission, players may overwrite the pattern for themself.
