@@ -39,10 +39,10 @@ Set a time in milliseconds, which must expire before being able to sort an inven
 ### [Sorting Admin](Administration)
 Configure server defaults and allow players to overwrite them for themself.
 
-### [Autosort](Autosort-2.1.0)
+### [Autosort](Autosort)
 Automatically sort inventories when closing them. Doesn't work for the player inventory.
 
-### [Blacklist](Blacklist-2.1.0)
+### [Blacklist](Blacklist)
 Allow you to either define items that get ignored during stacking (eg for Stack Plugins), or define blocks whose inventories won't be sorted.
 
 ### Other Features
