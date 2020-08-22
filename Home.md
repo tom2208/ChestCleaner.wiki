@@ -20,7 +20,7 @@ Click on the titles for further details.
 ### [Autorefill](Autorefill)
 You can get blocks and consumables automatically refilled in the hotbar or extra-slot.
 
-### [Cleaning Item](Cleaningitem-2.1.0)
+### [Cleaning Item](Cleaningitem)
 You can configure an Item to be used as cleaning item. When you hold that item and: 
 * `right-click` on a block with an inventory, that blocks inventory will get sorted.
 * `shift + right-click`, your Inventory gets sorted.
@@ -50,10 +50,10 @@ Allow you to either define items that get ignored during stacking (eg for Stack 
 
 If you have the `chestcleaner.update` permission and there is a new update for this plugin available, you will get a message saying so on joining the server.
 
-## [Permissions](Permissions-2.1.0)
+## [Permissions](Permissions)
 Overview of all permissions. Details are in the feature pages.
 
-## [Commands](Commands-2.1.0)
+## [Commands](Commands)
 Overview of all commands. Details are in the feature pages.
 
 ## Configuration
