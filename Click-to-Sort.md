@@ -3,7 +3,7 @@
 * [Permissions ](#Permissions)
 
 ## Description
-You can click outside of an inventory with the [middle mouse button](https://blog.chinavasion.com/wp-content/uploads/2014/04/middle-click-e1398188844290.png) to sort the invetory.
+You can click outside of an inventory with the [middle mouse button](https://blog.chinavasion.com/wp-content/uploads/2014/04/middle-click-e1398188844290.png) to sort the inventory.
 
 ![ClickSort](https://github.com/tom2208/ChestCleaner/blob/master/gifs/clicksort.gif?raw=true)
 
