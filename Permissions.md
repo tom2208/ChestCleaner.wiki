@@ -11,9 +11,11 @@ This is a quick overview of all Permissions for ChestCleaner.
 | `chestcleaner.cleaningitem.use` | allows the player to sort inventories of blocks
 | `chestcleaner.cleaningitem.use.owninventory` | allows the player to sort their own inventory
 | `chestcleaner.cooldown.immune` | whether the player is unaffected by the cooldown
+| `chestcleaner.clicksort` | To sort via Click Sort.
 | `chestcleaner.update` | whether the player gets a notification when a ChestCleaner update is available
 | `chestcleaner.cmd.sortingconfig.*` | parent permission for sortingconfig
 | `chestcleaner.cmd.sortingconfig.categories` | allow player to override the category order for themself using the /sortingconfig categories command
+| `chestcleaner.cmd.sortingconfig.categories.reset` | allow a player to use the command /sortingconfig categories reset
 | `chestcleaner.cmd.sortingconfig.pattern` | allow player to override the sorting pattern for themself using the /sortingconfig pattern command
 | `chestcleaner.cmd.sortingconfig.setautosort` | allow player to override the autosort toggle for themself using the /sortingconfig autosort command
 | `chestcleaner.cmd.cleaningitem.get` | allow player to get a cleaningitem using the /cleaningitem get command
@@ -21,6 +23,7 @@ This is a quick overview of all Permissions for ChestCleaner.
 | `chestcleaner.cmd.sortingconfig.setchatnotification` | allow player to toggle the chat sorting notification.
 | `chestcleaner.cmd.sortingconfig.setsortingsound` | allow player to toggle the sorting sound.
 | `chestcleaner.cmd.sortingconfig.reset` | allow a player to reset her/his configuration.
+| `chestcleaner.cmd.sortingconfig.clicksort` | Permission to execute: /sortingadmin clicksort <true/false>
 | `chestcleaner.cmd.cleaninventory.sort` | allow a player to use the /cleaninventory command
 | `chestcleaner.cmd.cleaninventory.own` | allow a player to use the /cleaninventory own command
 | `chestcleaner.cmd.cleaninventory.others` | allow player to use the /cleaninventory <player> command
