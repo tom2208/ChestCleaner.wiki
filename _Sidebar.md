@@ -7,6 +7,7 @@ ChestCleaner 2.1.0
   * [Autosort](Autosort)
   * [Cleaning Item](Cleaningitem)
   * [Clean Inventory Command](Command-Cleaninventory)
+  * [Click Sort](Click-to-Sort)
   * [Sorting Categories](Categories)
   * [Sorting Pattern](Pattern)
   * [Sorting Cooldown](Cooldown)
