@@ -13,20 +13,20 @@ Both blacklists contain item names and are configured the same way, however they
 **The inventory blacklist** defines blocks that get ignored if you want to try sorting an inventory of a block (only works for "openEvent = false" mode). For instance, if you don't want your player to sort hoppers, then you add hopper to the inventory blacklist.
 
 ## Commands
-* `/blacklist <stacking/inventory> list` 
+* `/blacklist <stacking/inventory/autorefill> list` 
     * get the currently configured blacklist of the server. Supports paging, simply add a page number at the end of the command to view that page.
-* `/blacklist <stacking/inventory> clear` 
+* `/blacklist <stacking/inventory/autorefill> clear` 
     * removes all items from the respective blacklist
-* `/blacklist <stacking/inventory> add` 
+* `/blacklist <stacking/inventory/autorefill> add` 
     * add the item in hand to the respective blacklist.
-* `/blacklist <stacking/inventory> add <item>` 
+* `/blacklist <stacking/inventory/autorefill> add <item>` 
     * add the item to the respective blacklist
-* `/blacklist <stacking/inventory> remove <item/index>` 
+* `/blacklist <stacking/inventory/autorefill> remove <item/index>` 
     * remove the item from the respective blacklist. You can also enter a number, the index, which you get from the `list` command.
     
 ## Permissions
 * `chestcleaner.cmd.admin.blacklist` 
-    * allow player to change both blacklists for the server.
+    * allow player to change all blacklists for the server.
 
 ## Config
 * the blacklists are saved/configured in config.yml
@@ -37,4 +37,6 @@ blacklist:
     - bed
   inventory:
     - furnace
+  autorefill:
+    - stone
 ```
