@@ -1,4 +1,4 @@
-ChestCleaner 2.2.1
+ChestCleaner 2.2.3
 * [Home](Home)
 * [Changelist 2.0](Changelist)
 * [Migration Guide 2.0](Migration-Guide)
