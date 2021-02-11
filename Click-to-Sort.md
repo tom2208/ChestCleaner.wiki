@@ -4,7 +4,7 @@
 
 ## Description
 You can click outside of an inventory with the [middle mouse button](https://blog.chinavasion.com/wp-content/uploads/2014/04/middle-click-e1398188844290.png) to sort the inventory.
-Note: The plugin uses the select block button (the middle mouse button per default) if you changed that the middle mouse button will not work.
+Note: The plugin uses the select block button (the middle mouse button is the minecraft default) if you changed that the middle mouse button will not work.
 
 ![ClickSort](https://github.com/tom2208/ChestCleaner/blob/master/gifs/clicksort.gif?raw=true)
 
