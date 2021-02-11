@@ -20,6 +20,6 @@ You can configure (enable / disable) this feature for the server default and for
 
 | Permission | Description |
 |---|---|
-| `chestcleaner.cmd.sortingconfig.clicksort` | Permission to execute: `/sortingadmin ClickSort <true/false>`  |
-| `chestcleaner.cmd.admin.config` | Permission i.a. to execute: `/sortingconfig ClickSort <true/false>` |
+| `chestcleaner.cmd.sortingconfig.clicksort` | Permission to execute: `/sortingconfig ClickSort <true/false>`  |
+| `chestcleaner.cmd.admin.config` | Permission i.a. to execute: `/sortingadmin ClickSort <true/false>` |
 | `chestcleaner.clicksort` | To sort via Click Sort. |
