@@ -28,7 +28,7 @@ You can configure an Item to be used as cleaning item. When you hold that item a
 Alternatively you can use the [/cleaninventory](Command-Cleaninventory-2.0) command
 
 ### [Sorting Categories](Categories)
-Allow you to define how the items are sorted.
+Allows you to define how the items are sorted.
 
 ### [Sorting Pattern](Pattern)
 Allows you to define how the items are put into the inventory slots after sorting.
