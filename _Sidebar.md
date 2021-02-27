@@ -1,5 +1,6 @@
 ChestCleaner 2.3.2
 * [Home](Home)
+* [FAQ](FAQ)
 * [Changelist 2.0](Changelist)
 * [Migration Guide 2.0](Migration-Guide)
 * Features
