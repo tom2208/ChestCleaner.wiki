@@ -2,7 +2,7 @@
 There are a few thing that you may need to do:
 ### 1. Players who want to use Click Sort need the permission to do so.
 Either you give the players op (`/op <playername>`) or
-you will need a permission plugin. One example for such a plugin is [LuckyPerms](https://www.spigotmc.org/resources/luckperms.28140/). Just install it on your server. To add permissions to the default player group (every player who joins the server) use: `/lp group default permission set <permission> <true/false>` in our case of Click Sort use: `/lp group default permission set chestcleaner.clicksort true`. Now every player has the permission to use the click sort feature. To change their individual perferences your players will need the permission `chestcleaner.cmd.sortingconfig.clicksort` too.
+you will need a permission plugin. One example for such a plugin is [LuckPerms](https://www.spigotmc.org/resources/luckperms.28140/). Just install it on your server. To add permissions to the default player group (every player who joins the server) use: `/lp group default permission set <permission> <true/false>` in our case of Click Sort use: `/lp group default permission set chestcleaner.clicksort true`. Now every player has the permission to use the click sort feature. To change their individual perferences your players will need the permission `chestcleaner.cmd.sortingconfig.clicksort` too.
 
 ### 2. Plugin Configuration
 You could try setting the globale default perference with: `/sortingadmin ClickSort <true/false>` and the individual with `/sortingadmin ClickSort <true/false>`.
