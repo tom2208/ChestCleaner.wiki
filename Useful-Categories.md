@@ -19,10 +19,10 @@ word: pressure_plate
 name: ButtonWord
 word: button 
 ```
-#### ButtonWord Category
+#### SubRedstoneList Category
 Page 1:
 ```
-==: SubRedstoneCategory
+==: ListCategory
 name: SubRedstoneList
 list:
 - redstone_torch
@@ -50,4 +50,33 @@ Page 2:
 - hopper
 - trapped_chest
 ```
-#### 
+#### TrapdoorWord Category
+```
+==: WordCategory
+name: TrapdoorWord
+word: trapdoor 
+```
+####  FenceGateWord Category
+```
+==: WordCategory
+name: FenceGateWord
+word: fence_gate
+```
+####  DoorWord Category
+```
+==: WordCategory
+name: DoorWord
+word: _door 
+```
+####  RedstoneMaster Category
+```
+==: MasterCategory
+name: RedstoneMaster
+list:
+- PressurePlateWord
+- ButtonWord
+- SubRedstoneList
+- TrapdoorWord
+- FenceGateWord
+- DoorWord
+```
