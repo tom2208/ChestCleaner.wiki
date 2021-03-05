@@ -23,6 +23,10 @@ See the examples for a visual explanation.
 
 Explanation Video for the Sorting Alorithm Configuration: https://youtu.be/zBcVTeyODVQ
 
+## Existing Categories you can add
+If you search for existing patterns by use use this article: [Useful Categories](https://github.com/tom2208/ChestCleaner/wiki/Useful-Categories)
+If you created useful own categories you want to share contact us and we will add them to the article so other user can benefit form your work.
+
 ## Types
 There are different Types of Categories. We differentiate between Built-in Categories and Configurable Categories. 
 The Built-in Categories can not be changed, only used in the category order definition. 
