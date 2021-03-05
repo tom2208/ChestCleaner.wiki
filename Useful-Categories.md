@@ -76,6 +76,7 @@ name: DoorWord
 word: _door 
 ```
 ####  RedstoneMaster Category
+This is the final category you should use.
 ```
 ==: MasterCategory
 name: RedstoneMaster
