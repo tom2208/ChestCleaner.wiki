@@ -1,7 +1,11 @@
 # Introduction
 
 # Categories
-## MC Version 1.16 Items
+
+## How to add Categories?
+Copy the category descriptions into a book. You have to copy each page seperatly. After that do not sign the book just hold it in your main hand and use the command: `/sortingadmin categories addFromBook`.
+
+## Useful Master Categories (MC v. 1.16)
 ### RedstoneMaster - A Category to sort redstone stuff
 ![RedstoneMaster](https://github.com/tom2208/ChestCleaner/blob/master/gifs/RedstoneMaster_v1.16.png?raw=true)
 
