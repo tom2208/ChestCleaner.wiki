@@ -8,7 +8,7 @@ Copy the category descriptions into a book. You have to copy each page seperatly
 * [Useful master categories MCv.1.16](#useful-master-categories-mc-v-116)
     * [RedstoneMaster](#redstonemaster---a-category-to-sort-redstone-stuff)
 
-## Useful Master Categories (MC v. 1.16)
+## Useful Categories (MC v. 1.16)
 ### RedstoneMaster - A Category to sort redstone stuff
 ![RedstoneMaster](https://github.com/tom2208/ChestCleaner/blob/master/gifs/RedstoneMaster_v1.16.png?raw=true)
 
