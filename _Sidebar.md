@@ -10,6 +10,7 @@ ChestCleaner 2.3.2
   * [Clean Inventory Command](Command-Cleaninventory)
   * [Click Sort](Click-to-Sort)
   * [Sorting Categories](Categories)
+  * [Useful Categories](Useful-Categories)
   * [Sorting Pattern](Pattern)
   * [Sorting Cooldown](Cooldown)
   * [Sorting Config](Sorting-Config)
