@@ -7,7 +7,7 @@ Copy the category descriptions into a book. You have to copy each page seperatly
 * [Useful master categories MCv.1.16](#useful-master-categories-mc-v-116)
     * [RedstoneMaster](#redstonemaster---a-category-to-sort-redstone-stuff)
     * [ToolsMatSortedList](#toolsmatsortedlist---to-sort-your-tools)
-
+    * [FoodList](#foodlist--to-sort-your-food)
 # Useful Categories (MC v. 1.16)
 ## RedstoneMaster - A Category to sort redstone stuff
 ![RedstoneMaster](https://github.com/tom2208/ChestCleaner/blob/master/gifs/RedstoneMaster_v1.16.png?raw=true)
@@ -132,4 +132,53 @@ Third Page:
 - flint_and_steel
 - compass
 - clock
+```
+## FoodList- to sort your Food
+![](https://github.com/tom2208/ChestCleaner/blob/master/gifs/FoodList.png?raw=true)
+
+First page:
+```
+==: ListCategory
+name: FoodList
+list:
+- porkchop
+- cooked_porkchop 
+- beef
+- cooked_beef
+- chicken
+- cooked_chicken
+- mutton
+- cooked_mutton
+- rabbit
+- cooked_rabbit
+- salmon 
+```
+Second page:
+```
+- cooked_salmon
+- cod
+- cooked_cod
+- rotten_flesh
+- potato
+- baked_potato
+- carrot
+- golden_carrot
+- beetroot
+- apple
+- golden_apple
+- enchanted_golden_apple
+```
+Thrid page:
+```
+- melon_slice
+- sweet_berries
+- dried_kelp
+- beetroot_soup
+- rabbit_stew
+- mushroom_stew
+- bread
+- honey_bottle
+- cookie
+- pumpkin_pie
+- cake
 ```
