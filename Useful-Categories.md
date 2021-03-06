@@ -168,7 +168,7 @@ Second page:
 - golden_apple
 - enchanted_golden_apple
 ```
-Thrid page:
+Third page:
 ```
 - melon_slice
 - sweet_berries
