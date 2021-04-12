@@ -15,3 +15,5 @@ There are several types of nodes:
 * _**definite execute node**_: colored yellow; these nodes are similar to the executables but this node will not only execute if the alogrith ends here it further forces the alogirth ending and executing the command. This is useful for commands that need texts as an argument. In our example we got the command `/cleaningitem name <name>` a space would result in a new argument thus in an sytax error if the text is long enough. This node can be a type node too.
 
 * _**neutral node**_: short neutrals; colored white; these nodes can not be executed if the algorith ends on them this would result in an synatax error message sent to the CommandSender. An example for this node is `active` on the image. (this nodes is an executable in our code too and sends the status of the cleaning item being active or not but we change that for our explanation)
+
+* _**the root**_: colored green; there is alway only one root. The root itself can be an executable but not a type node. An example for a executable root is the CleanInventory command. Its label gets initialized with the CommandTree.
