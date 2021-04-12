@@ -32,5 +32,5 @@ ChestCleaner 1.7
 
 
 [For Developers](For-Developers)
-  Datastructures
+  * Datastructures
   * [CommandTree](CommandTree)
