@@ -31,6 +31,6 @@ ChestCleaner 1.7
   * [Command timer](Command-timer)
 
 
-Misc
-  * [WIP](Work-In-Progress)
-  * [For Developers](For-Developers)
+[For Developers](For-Developers)
+  Datastructures
+  * [CommandTree](CommandTree)
