@@ -31,6 +31,7 @@ ChestCleaner 1.7
   * [Command timer](Command-timer)
 
 
-[For Developers](For-Developers)
+For Developers
+  * [Home](For-Developers)
   * Datastructures
     * [CommandTree](CommandTree)
