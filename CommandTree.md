@@ -2,13 +2,13 @@
 While implenting we got confronted with a repeating pattern of code: Some nested-ifs to assign the functionality to the right subcommand; syntax error messaging needed a high amount of hard-coding; the TabComplition for every new command was a very similar thing too.
 
 ## Solution: The CommandTree datastructure
-Our solution is a tree structure for the commands. Every node represents a subcommand thus a command a CommandSender wants to execute would be a path on the command tree. I will elaborate it by using a cutout of the CommandTree of our CleaningItemCommand class.
+Our solution is a tree structure for the commands. Every node represents a subcommand thus a command a CommandSender wants to execute would be a path on the command tree. It checks for the arguments being valid for the special nodes and then executes the correct command or sends an errror message. I will elaborate it in detail by using a cutout of the CommandTree of our CleaningItemCommand class.
 
 ![CommandTree Example: CleaningItemCommand](https://github.com/tom2208/ChestCleaner/blob/master/gifs/commandTreeExample.PNG?raw=true)
 
 There are several types of nodes:
 
-* _**type node**_: indicated with `type:<label>` in the image; this node checks if the argument can be interpreted as a special type (eg. BlacklistType, Player, String, Float)
+* _**type node**_: indicated with `type:<label>` in the image; this node checks if the argument can be interpreted as a special type (eg. BlacklistType, Player, String, Float). Important is: the children of a node can be neutrales or they must differentiate in their type. If we have two nodes with the same type only one will be reached every time.
 
 *  _**executable node**_: short executables; colored blue; idicates an executable command. That means if a player trys to execute a command the algorithm goes through the CommandTree and if it ends on an executable command it will try to execute it (This would work for `/cleaningitem get`). This node can be a type node too.
 
