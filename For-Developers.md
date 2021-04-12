@@ -4,4 +4,4 @@
 * We use [JavaDoc standards](https://www.oracle.com/technetwork/java/javase/documentation/index-137868.html) to comment our code (https://en.wikipedia.org/wiki/Javadoc)
 
 ## Datastructures
-> [CommandTree](https://github.com/tom2208/ChestCleaner/wiki/CommandTree) : a more efficent and dynamic way of implementing a command
+> [CommandTree](https://github.com/tom2208/ChestCleaner/wiki/CommandTree) : a more efficient and dynamic way of implementing a command
