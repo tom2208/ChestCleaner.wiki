@@ -13,7 +13,7 @@ when migrating to version 2.0. A lot of things have changed, that is why it is a
 
 ## Features
 
-![Sorting Example](https://github.com/tom2208/ChestCleaner/blob/master/gifs/sorting.gif)
+![Sorting Example](https://github.com/tom2208/ChestCleaner/blob/master/assets/gifs/sorting.gif)
 
 Click on the titles for further details.
 
