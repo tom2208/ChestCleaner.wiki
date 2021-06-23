@@ -10,7 +10,7 @@ Copy the category descriptions into a book. You have to copy each page seperatly
     * [FoodList](#foodlist--to-sort-your-food)
 # Useful Categories (MC v. 1.16)
 ## RedstoneMaster - A Category to sort redstone stuff
-![RedstoneMaster](https://github.com/tom2208/ChestCleaner/blob/master/gifs/RedstoneMaster_v1.16.png?raw=true)
+![RedstoneMaster](https://github.com/tom2208/ChestCleaner/blob/master/assets/gif/RedstoneMaster_v1.16.png?raw=true)
 
 **You have to add the following categories for that:**
 
@@ -90,7 +90,7 @@ list:
 ```
 
 ## ToolsMatSortedList - to sort your Tools
-![](https://github.com/tom2208/ChestCleaner/blob/master/gifs/toolsMatSortedList.png?raw=true)
+![](https://github.com/tom2208/ChestCleaner/blob/master/assets/gif/toolsMatSortedList.png?raw=true)
 
 First page:
 ```
@@ -134,7 +134,7 @@ Third Page:
 - clock
 ```
 ## FoodList- to sort your Food
-![](https://github.com/tom2208/ChestCleaner/blob/master/gifs/FoodList.png?raw=true)
+![](https://github.com/tom2208/ChestCleaner/blob/master/assets/gif/FoodList.png?raw=true)
 
 First page:
 ```
