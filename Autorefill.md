@@ -7,15 +7,15 @@ You can get blocks, breakables and consumables automatically refilled in the hot
 
 **Refilling your blocks automatically**
 
-![Block Refill](https://github.com/tom2208/ChestCleaner/blob/master/gifs/block_refill.gif)
+![Block Refill](https://github.com/tom2208/ChestCleaner/blob/master/assets/gif/block_refill.gif)
 
 **Refilling your breakables (like tools) automatically**
 
-![Breakables Refill](https://github.com/tom2208/ChestCleaner/blob/master/gifs/breakable_refill.gif)
+![Breakables Refill](https://github.com/tom2208/ChestCleaner/blob/master/assets/gif/breakable_refill.gif)
 
 **Refilling your consumables (like food) automatically**
 
-![Consumables Refill](https://github.com/tom2208/ChestCleaner/blob/master/gifs/consumable_refill.gif)
+![Consumables Refill](https://github.com/tom2208/ChestCleaner/blob/master/assets/gif/consumable_refill.gif)
 
 ## Permissions
 By default all players have these permissions.
