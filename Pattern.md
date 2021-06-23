@@ -14,19 +14,19 @@ There is a default pattern for the server, but with the correct permission, play
 ## Patterns
 _**LEFT_TO_RIGHT_TOP_TO_BOTTOM**_
 
-![ID: LEFT_TO_RIGHT_TOP_TO_BOTTOM](https://github.com/tom2208/ChestCleaner/blob/master/gifs/lrtb.png?raw=true)
+![ID: LEFT_TO_RIGHT_TOP_TO_BOTTOM](https://github.com/tom2208/ChestCleaner/blob/master/assets/png/lrtb.png?raw=true)
 
 _**RIGHT_TO_LEFT_BOTTOM_TO_TOP**_
 
-![ID: RIGHT_TO_LEFT_BOTTOM_TO_TOP](https://github.com/tom2208/ChestCleaner/blob/master/gifs/rlbt.png?raw=true)
+![ID: RIGHT_TO_LEFT_BOTTOM_TO_TOP](https://github.com/tom2208/ChestCleaner/blob/master/assets/png/rlbt.png?raw=true)
 
 _**TOP_TO_BOTTOM_LEFT_TO_RIGHT**_
 
-![ID: TOP_TO_BOTTOM_LEFT_TO_RIGHT](https://github.com/tom2208/ChestCleaner/blob/master/gifs/tblr.png?raw=true)
+![ID: TOP_TO_BOTTOM_LEFT_TO_RIGHT](https://github.com/tom2208/ChestCleaner/blob/master/assets/png/tblr.png?raw=true)
 
 **_BOTTOM_TO_TOP_LEFT_TO_RIGHT_**
 
-![ID: BOTTOM_TO_TOP_LEFT_TO_RIGHT](https://github.com/tom2208/ChestCleaner/blob/master/gifs/btlr.png?raw=true)
+![ID: BOTTOM_TO_TOP_LEFT_TO_RIGHT](https://github.com/tom2208/ChestCleaner/blob/master/assets/png/btlr.png?raw=true)
 
 
 ## Commands
