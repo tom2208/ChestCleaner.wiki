@@ -4,7 +4,7 @@ While implenting we got confronted with a repeating pattern of code: Some nested
 ## The Solution: The CommandTree datastructure
 Our solution is a tree structure for the commands. Every node represents a subcommand thus a command a CommandSender wants to execute would be a path on the command tree. It checks for the arguments being valid for the special nodes and then executes the correct command or sends an errror message. I will elaborate it in detail by using a cutout of the CommandTree of our CleaningItemCommand class.
 
-![CommandTree Example: CleaningItemCommand](https://github.com/tom2208/ChestCleaner/blob/master/gifs/commandTreeExample.PNG?raw=true)
+![CommandTree Example: CleaningItemCommand](https://github.com/tom2208/ChestCleaner/blob/master/assets/png/commandTreeExample.png?raw=true)
 
 There are several types of nodes:
 
