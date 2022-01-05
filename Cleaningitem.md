@@ -1,8 +1,3 @@
-* [Description](#description)
-* [Commands](#commands)
-* [Permissions](#permissions)
-* [Config](#config)
-
 ## Description
 You can configure an Item to be used as cleaning item. When you hold that item and: 
 * `right-click` on a block with an inventory, that blocks inventory will get sorted.
@@ -14,7 +9,7 @@ If you pick a stackabale item for example a gold nugget, then the item gets remo
 
 **SHIFT + RIGHT CLICK to sort own inventory**
 
-![Sorting Own Inventory ](https://github.com/tom2208/ChestCleaner/blob/master/assets/gif/cleaningitem_sort_own_inventory.gif)
+![Sorting Own Inventory ](https://github.com/tom2208/ChestCleaner/blob/master/assets/gif/cleaningitem_sort_own_inventory.gif?raw=true)
 
 ### Properties
 When you change the item's name or lore, the previous cleaningitems will not work anymore. For example, first you have iron_hoe as cleaningitem. Every iron_hoe works as cleaningitem. Then you give it a name, like "mycleaningtool". Now all iron_hoes that don't have that name will not work anymore.
@@ -25,14 +20,14 @@ When it is active, using the cleaningItem will reduce its durability, if it has 
 
 **Sorting with an stackable item (durabilityLoss=true)**
 
-![Sorting With Item](https://github.com/tom2208/ChestCleaner/blob/master/assets/gif/cleaningitem_item_sorting.gif) 
+![Sorting With Item](https://github.com/tom2208/ChestCleaner/blob/master/assets/gif/cleaningitem_item_sorting.gif?raw=true) 
 
 **Sorting with a tool (durabilityLoss=true)**
 
-![Sorting With Tool](https://github.com/tom2208/ChestCleaner/blob/master/assets/gif/cleaningitem_tool_sorting.gif)
+![Sorting With Tool](https://github.com/tom2208/ChestCleaner/blob/master/assets/gif/cleaningitem_tool_sorting.gif?raw=true)
 
 ### Disable
-You can disable the cleaningitem by setting the cleaningitem active toggle (in config.yml or with command). Then only [Autosorting](Autosort) and the [/cleaninventory](Command-Cleaninventory) command work for sorting.
+You can disable the cleaningitem by setting the cleaningitem active toggle (in config.yml or with command). Then only [Autosorting](Autosort) and the [/cleaninventory](#CleanInventory-Commands) command work for sorting.
 
 ### openEvent
 There are two modes for the cleaningitem. Which mode is used is set by the cleaningitem.openEvent toggle.
@@ -47,59 +42,36 @@ Technically:
 
  Permission for to change the toggle: `chestcleaner.cmd.admin.cleaningitem.setopenevent`
 
-## Commands
-* `/cleaningitem get` 
-    * get a cleaningitem
-* `/cleaningitem give <player/@a>` 
-    * give player or all players a cleaningitem
-* `/cleaningitem set` 
-    * set the cleaningitem to the item in hand
-* `/cleaningitem name` 
-    * get the cleaningitem name
-* `/cleaningitem name <name>` 
-    * set the cleaningitem name 
-    (You can use color-codes like: &1, &5, .. https://minecraft.tools/en/color-code.php just replace "§" to "&"). That doesn't mean that old cleaning items will get a new name, instead they will not work anymore. To get the working cleaning item use `/cleaningitem get`.
-* `/cleaningitem lore` 
-    * get the cleaningitem lore
-* `/cleaningitem lore <name>` 
-    * set the cleaningitem lore
-    (You can use color-codes like: &1, &5, .. https://minecraft.tools/en/color-code.php just replace "§" to "&"). That doesn't mean that old cleaning items will get a new name, instead they will not work anymore. To get the working cleaning item use `/cleaningitem get`.
-* `/cleaningitem active` 
-    * get the value for the cleaningiteam active toggle
-* `/cleaningitem active <true/false>` 
-    * set the value for the cleaningitem active toggle
-* `/cleaningitem durabilityLoss` 
-    * get the durabilityLoss active toggle
-* `/cleaningitem durabilityLoss <true/false>` 
-    * set the durabilityLoss active toggle
-* `/cleaningitem openEvent` 
-    * get the openEvent active toggle
-* `/cleaningitem openEvent <true/false>` 
-    * set the openEvent active toggle
-    
+ ## Commands
+
+| Command                                     | Explanation                                                  | Permission                                            |
+| ------------------------------------------- | ------------------------------------------------------------ | ----------------------------------------------------- |
+| /cleaningitem get                           | Gives you a cleaning item.                                   | chestcleaner.cmd.cleaningitem.get                     |
+| /cleaningitem give \<player/@all\>          | Give a player or all players (@all) a cleaning item.         | chestcleaner.cmd.cleaningitem.give                    |
+| /cleaningitem set                           | Sets the cleaning item to the item you are holding.          | chestcleaner.cmd.admin.cleaningitem.setitem           |
+| /cleaningitem name \<name\>                 | Sets the name of the cleaning item. (Does not rename existing cleaning items, that means they will not work anymore after running this command). | chestcleaner.cmd.admin.cleaningitem.rename            |
+| /cleaningitem lore \<lore\>                 | Sets the lore of the cleaning item. (Does not change the lore of existing cleaning items, that means they will not work anymore after running this command). | chestcleaner.cmd.admin.cleaningitem.setlore           |
+| /cleaningitem active \<true/false\>         | Activates or deactivates the cleaning item (does not remove the existing items, they will just lose their functionality while deactivated). | chestcleaner.cmd.admin.cleaningitem.setactive         |
+| /cleaningitem durabilityLoss \<true/false\> | Activates or deactivates the durability loss of the cleaning item. Durability loss means: after using your cleaning item it will lose durability if possible, otherwise it gets removed form the inventory. | chestcleaner.cmd.admin.cleaningitem.setdurabilityloss |
+| /cleaningitem openEvent \<true/false\>      | Activates or deactivates the openEvent.                      | chestcleaner.cmd.admin.cleaningitem.setopenevent      |
+
 ## Permissions
-* `chestcleaner.cmd.cleaningitem.get` 
-    * allow player to get a cleaningitem using the /cleaningitem get command
-* `chestcleaner.cmd.cleaningitem.give` 
-    * allow player to give a player/all players a cleaningitem using the /cleaningitem give command
-* `chestcleaner.cmd.admin.cleaningitem.*` 
-    * allow all changes to the cleaningitem and get & give commands
-* `chestcleaner.cmd.admin.cleaningitem.setitem` 
-    * whether the player can use the /cleaningitem set command
-* `chestcleaner.cmd.admin.cleaningitem.rename` 
-    * whether the player can use the /cleaningitem rename command
-* `chestcleaner.cmd.admin.cleaningitem.setlore` 
-    * whether the player can use the /cleaningitem lore command
-* `chestcleaner.cmd.admin.cleaningitem.setactive` 
-    * whether the player can use the /cleaningitem active command
-* `chestcleaner.cmd.admin.cleaningitem.setdurabilityloss` 
-    * whether the player can use the /cleaningitem durabilityLoss command
-* `chestcleaner.cmd.admin.cleaningitem.setopenevent` 
-    * whether the player can use the /cleaningitem openEvent command
+
+| Permission                                            | Explanation                                                  |
+| ----------------------------------------------------- | ------------------------------------------------------------ |
+| chestcleaner.cmd.cleaningitem.get                     | Allows you to get a cleaning item with the /cleaningitem command. |
+| chestcleaner.cmd.cleaningitem.give                    | Allows you to give a player or all players a cleaning item with the /cleaningitem command. |
+| chestcleaner.cmd.admin.cleaningitem.setitem           | Allows you to use the /cleaningitem set command.             |
+| chestcleaner.cmd.admin.cleaningitem.rename            | Allows you to use the /cleaningitem name command.            |
+| chestcleaner.cmd.admin.cleaningitem.setlore           | Allows you to use the /cleaningitem lore command.            |
+| chestcleaner.cmd.admin.cleaningitem.setactive         | Allows you to use the /cleaningitem active command.          |
+| chestcleaner.cmd.admin.cleaningitem.setdurabilityloss | Allows you to use the /cleaningitem durabilityloss command.  |
+| chestcleaner.cmd.admin.cleaningitem.setopenevent      | Allows you to use the /cleaningitem openevent command.       |
+| chestcleaner.cmd.admin.cleaningitem.*                 | Allows you to use all cleaning item commands.                |
 
 ## Config
 * the cleaningitem is saved/configured in config.yml
-```
+```yaml
 cleaningItem:
   active: true
   durability: true
