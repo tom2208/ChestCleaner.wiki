@@ -1,5 +1,5 @@
 
-Wikis for older versions:
+**Links to Wikis of other versions:**
 | Version                                        |
 | ---------------------------------------------- |
 | [2.4.0 - 2.4.2](https://github.com/tom2208/ChestCleaner/blob/v2.4.2/wiki.md) |
