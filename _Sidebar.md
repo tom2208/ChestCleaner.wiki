@@ -1,4 +1,4 @@
-ChestCleaner 2.3.2
+ChestCleaner 2.4.2
 * [Home](Home)
 * [FAQ](FAQ)
 * [Migration Guide 2.0](Migration-Guide)
