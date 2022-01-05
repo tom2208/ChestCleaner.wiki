@@ -13,24 +13,25 @@ Both blacklists contain item names and are configured the same way, however they
 **The inventory blacklist** defines blocks that get ignored if you want to try sorting an inventory of a block (only works for "openEvent = false" mode). For instance, if you don't want your player to sort hoppers, then you add hopper to the inventory blacklist.
 
 ## Commands
-* `/blacklist <stacking/inventory/autorefill> list` 
-    * get the currently configured blacklist of the server. Supports paging, simply add a page number at the end of the command to view that page.
-* `/blacklist <stacking/inventory/autorefill> clear` 
-    * removes all items from the respective blacklist
-* `/blacklist <stacking/inventory/autorefill> add` 
-    * add the item in hand to the respective blacklist.
-* `/blacklist <stacking/inventory/autorefill> add <item>` 
-    * add the item to the respective blacklist
-* `/blacklist <stacking/inventory/autorefill> remove <item/index>` 
-    * remove the item from the respective blacklist. You can also enter a number, the index, which you get from the `list` command.
-    
+
+| Command                                        | Explanation                                                  | Permission                       |
+| ---------------------------------------------- | ------------------------------------------------------------ | -------------------------------- |
+| /blacklist \<blacklist\> add                   | Adds the material of the item you are holding in your main hand to the specified blacklist. | chestcleaner.cmd.admin.blacklist |
+| /blacklist \<blacklist\> add \<materialId\>    | Adds the specified material to the specified blacklist.      | chestcleaner.cmd.admin.blacklist |
+| /blacklist \<blacklist\> remove                | Removes the material of the item you are holding in your main hand from the specified blacklist. | chestcleaner.cmd.admin.blacklist |
+| /blacklist \<blacklist\> remove \<materialId\> | Removes the material of the item you are holding in your main hand from the specified blacklist. | chestcleaner.cmd.admin.blacklist |
+| /blacklist \<blacklist\> list                  | Prints out the specified blacklist.                          | chestcleaner.cmd.admin.blacklist |
+| /blacklist \<blacklist\> clear                 | Removes every entry of the specified blacklist.              | chestcleaner.cmd.admin.blacklist |
+
 ## Permissions
-* `chestcleaner.cmd.admin.blacklist` 
-    * allow player to change all blacklists for the server.
+
+| Permission                       | Explanation                                     |
+| -------------------------------- | ----------------------------------------------- |
+| chestcleaner.cmd.admin.blacklist | Allows the player to use all blacklist commands |
 
 ## Config
 * the blacklists are saved/configured in config.yml
-```
+```yaml
 blacklist:
   stacking:
     - air
