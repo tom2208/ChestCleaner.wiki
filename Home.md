@@ -1,5 +1,8 @@
 
-**_This wiki is for version 2.3.2, the wiki for 2.4.0 you can find here: [Wiki 2.4.0](https://github.com/tom2208/ChestCleaner/blob/v2.4.0/wiki.md)_**
+Wikis for older versions:
+| Version                                        |
+| ---------------------------------------------- |
+| [2.4.0 - 2.4.2](https://github.com/tom2208/ChestCleaner/blob/v2.4.2/wiki.md) |
 
 Welcome to the ChestCleaner wiki! Here you can find tutorials and explanations for all (if the wiki is finished) features of the plugin. 
 **Here is the [Wiki for developers.](For-Developers)**
