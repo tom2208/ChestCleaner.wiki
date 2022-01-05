@@ -8,155 +8,40 @@ ChestCleaner has server defaults for all configuration options.
 Players with certain permissions can overwrite some of these defaults for themself.
 These player settings will not affect the server defaults or other players.
 Following settings may be changed by players:
-* [autosort toggle](Autosort)
-* [pattern](Pattern)
-* [categories](Categories) (the category order, players can't add their own categories)
 
 Most of the default server settings can be changed using the `/sortingadmin` command, whereas the player settings can be changed using the `/sortingconfig` command.
 
 
 ## Commands
-This section is only for the `/sortingadmin` command. Also for the feature explanations, check the respective page.
-* Settings pertaining to the Cleaningitem can be changed using the [/cleaningitem](Cleaningitem) command.
-* The blacklist can be changed using the [/blacklist](Blacklist) command.
-
-
-* `/sortingadmin autosort` 
-    * get the currently configured autosort toggle for the server.
-* `/sortingadmin autosort <true/false>` 
-    * Sets the autosort toggle for the server. It will affect every player that hasn't overwritten the toggle for themself.
-* `/sortingadmin pattern` 
-    * get the currently configured default pattern for the server.
-* `/sortingadmin pattern <pattern>` 
-    * Sets the default pattern for the server. It will affect every player that hasn't overwritten the pattern for themself.
-* `/sortingadmin categories` 
-    * get the default category order
-* `/sortingadmin categories set <name,name,..>` 
-    * set the default category order. Same syntax as `/sortingconfig categories set`
-* `/sortingadmin categories addFromBook` 
-    * add a category from the book in hand.
-* `/sortingadmin categories getAsBook <name>` 
-    * get a category as a book.
-* `/sortingadmin cooldown` 
-    * get the currently configured [cooldown](Cooldown-2.0) time for ther server.
-* `/sortingadmin cooldown <timeInMilliseconds>` 
-    * Sets the cooldown time for the server. 
-    It will affect every player who hasn't got the `chestcleaner.cooldown.immune` permission.
-* `/sortingadmin cooldown active` 
-    * get if the cooldown is currently active for the server.
-* `/sortingadmin cooldown active <true/false>` 
-    * activates or deactivates the default of  the sorting cooldown for the server. 
-    It will affect every player who hasn't got the `chestcleaner.cooldown.immune` permission.
-* `/sortingadmin chatNotification <true/false>`
-    * activates or deactivates the default chat notification for sorting.
-* `/sortingadmin sortingSound <true/false>`
-    * activates or deactivates the default sorting sound.
-* `/sortingadmin refill <blocks/consumables/breakables> <true/false>`
-    * activates or deactivates the autorefill for blocks/consumables/breakables.
-* `/sortingadmin refill <true/false>`
-    * activates or deactivates the autorefill for blocks and consumables and breakables.
-* `/sortingadmin ClickSort <true/false>`
-    * Sets the server default for the click sort feature.
+| Command                                                    | Explanation                                                  | Permission                                                   |
+| ---------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| /sortingadmin autosort                                     | Tells you the current configuration for autosort of the server. | chestcleaner.cmd.admin.config                                |
+| /sortingadmin autosort \<true/false>                       | Sets the autosort toggle for the server. It will affect every player that hasn't overwritten the toggle for themself (using /sortingconfig). | chestcleaner.cmd.admin.config                                |
+| /sortingadmin pattern                                      | Tells you the current configuration for the default pattern of the server. | chestcleaner.cmd.admin.config                                |
+| /sortingadmin pattern \<pattern>                           | Sets the default pattern for the server. This will affect every player that hasn't overwritten the pattern for themself (using /sortingconfig). | chestcleaner.cmd.admin.config                                |
+| /sortingadmin categories                                   | Tells the default category order.                            | chestcleaner.cmd.admin.config                                |
+| /sortingadmin categories set \<name0> \<name1> ...         | Set the default category order.                              | chestcleaner.cmd.admin.config                                |
+| /sortingadmin categories addFromBook                       | Adds the category from the book in hand.                     | chestcleaner.cmd.admin.config                                |
+| /sortingadmin categories getAsBook \<name>                 | Drops you the category with the name \<name> as a book.      | chestcleaner.cmd.admin.config                                |
+| /sortingadmin cooldown \<cooldown>                         | Gives you the current configuration of the cooldown with the id \<cooldown>. | chestcleaner.cmd.admin.config                                |
+| /sortingadmin cooldown \<cooldown> active                  | Tells you if the configuration for the cooldown with the id \<cooldown> is active or not. | chestcleaner.cmd.admin.config                                |
+| /sortingadmin cooldown \<cooldown> active \<true/false>    | Actrivates (true) or deactivates the cooldown with the id \<cooldown>. | chestcleaner.cmd.admin.config **and** chestcleaner.cmd.admin.cooldown |
+| /sortingadmin cooldown \<cooldown> set timeInMilliseconds  | Sets the cooldown with the id \<cooldown> in milliseconds (1second = 1000 milliseconds). | chestcleaner.cmd.admin.config                                |
+| /sortingadmin chatNotification                             | Tells you if the chat notifications are enabled.             | chestcleaner.cmd.admin.config                                |
+| /sortingadmin chatNotification \<true/false>               | Enables or disables the chat notifications.                  | chestcleaner.cmd.admin.config                                |
+| /sortingadmin sortingSound active                          | Tells you if the sorting sound is active.                    | chestcleaner.cmd.admin.config                                |
+| /sortingadmin sortingSound active <true/false>             | Activates or deactivates the sorting sound.                  | chestcleaner.cmd.admin.config                                |
+| /sortingadmin sortingSound set \<sound>                    | Sets the sorting sound to the sound with the name \<sound>   | chestcleaner.cmd.admin.config                                |
+| /sortingadmin sortingSound set \<sound> \<volume>          | Sets the sorting sound to the sound with the name \<sound> with the volume \<volume>. | chestcleaner.cmd.admin.config                                |
+| /sortingadmin sortingSound set \<sound> \<volume> \<pitch> | Sets the sorting sound to the sound with the name \<sound> with the volume \<volume> and the pitch \<pitch>. | chestcleaner.cmd.admin.config                                |
+| /sortingadmin clickSort                                    | Tells you if the click sort is active.                       | chestcleaner.cmd.admin.config                                |
+| /sortingadmin clickSort \<true/false>                      | Activates or deactivates click sort.                         | chestcleaner.cmd.admin.config                                |
+| /sortingadmin refill \<type>                               | Tells you if a type of auto refill is active or not (server default). | chestcleaner.cmd.admin.config                                |
+| /sortingadmin refill \<type> \<true/false>                 | Activates or deactivates the auto refill with the type \<type> (server default). | chestcleaner.cmd.admin.config                                |
+| /sortingadmin refill \<true/false>                         | Activates or deactivates the auto refill of all types (server default). | chestcleaner.cmd.admin.config                                |
 
 ## Permissions
-Only Server OPs have these permissions by default.
-
-* `chestcleaner.cmd.admin.*` 
-    * allow player to change all defaults for the server.
-* `chestcleaner.cmd.admin.config` 
-    * allow player to change all defaults for the server except blacklist, cleaningitem and cooldown. They have separate permissions.
-* `chestcleaner.cmd.admin.cooldown` 
-    * allow player to change all defaults for the server except blacklist, cleaningitem and cooldown. They have separate permissions.
-* `chestcleaner.cmd.admin.blacklist` 
-    * allow player to change both blacklists for the server.
-* `chestcleaner.cmd.admin.cleaningitem.*` 
-    * allow all changes to the cleaningitem and get & give commands
-
-## Config
-* the server defaults are saved/configured in config.yml
-```
-updateMessage: true
-locale:
-  lang: en
-  country: GB
-default:
-  autosort: false
-  pattern: LEFT_TO_RIGHT_TOP_TO_BOTTOM
-  categories:
-    - AlphaBackAsc
-    - IsBlock
-  autorefill:
-    breakables: true
-  sorting:
-    notification: true
-    sound: true
-  refill:
-    blocks: true
-    consumables: true
-    breakables: true
-cleaningItem:
-  active: true
-  durability: true
-  openEvent: true
-  item:
-    ==: org.bukkit.inventory.ItemStack
-    v: 2230
-    type: IRON_HOE
-cooldown:
-  active: true
-  time: 5000
-blacklist:
-  stacking:
-    - air
-  inventory:
-    - furnace
-
-# Changeable through books
-categories:
-  words:
-    - ==: WordCategory
-      name: StoneWord
-      word: stone
-    - ==: WordCategory
-      name: StairWord
-      word: stair
-    - ==: WordCategory
-      name: SlabWord
-      word: slab
-    - ==: WordCategory
-      name: CarpetWord
-      word: carpet
-  lists:
-    - ==: ListCategory
-      name: StoneList
-      list:
-        - stone
-        - stone_bricks
-        - mossy_stone_bricks
-        - cracked_stone_bricks
-        - chiseled_stone_bricks
-        - smooth_stone
-        - granite
-        - polished_granite
-        - diorite
-        - polished_diorite
-        - andesite
-        - polished_andesite
-        - gravel
-    - ==: ListCategory
-      name: DirtList
-      list:
-        - dirt
-        - grass_block
-        - grass_path
-        - coarse_dirt
-        - podzol
-        - mycelium
-  master:
-    - ==: MasterCategory
-      name: StoneMaster
-      list:
-        - StoneList
-        - StoneWord
-```
-
+| Permission                      | Explanation                                |
+| ------------------------------- | ------------------------------------------ |
+| chestcleaner.cmd.admin.config   | Allows you to configure nearly everything. |
+| chestcleaner.cmd.admin.cooldown | Allows you to to set the cooldowns         |
