@@ -3,7 +3,7 @@
 * [Config](#config)
 
 ## Description
-You can get blocks, breakables and consumables automatically refilled in the hotbar or extra-slot. This can be configured in the config.yml or with commands [for the whole server](Administration#commands) or [individual](Sorting-Config#commands).
+You can get blocks, breakables and consumables automatically refilled in the hotbar or extra-slot. This can be configured in the config.yml or with commands [for the whole server](Administration#commands) or [individual](Sorting-Config#commands). You can prevent items to get autorefilled by adding them to the autorefill blacklist.
 
 **Refilling your blocks automatically**
 
