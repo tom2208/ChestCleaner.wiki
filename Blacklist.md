@@ -12,6 +12,8 @@ Both blacklists contain item names and are configured the same way, however they
 
 **The inventory blacklist** defines blocks that get ignored if you want to try sorting an inventory of a block (only works for "openEvent = false" mode). For instance, if you don't want your player to sort hoppers, then you add hopper to the inventory blacklist.
 
+**The autorefill blacklist** defines items that get ignored by autorefill. Some people don't like shulkerboxes to be refilled, you could set that onto this blacklist.
+
 ## Commands
 
 | Command                                        | Explanation                                                  | Permission                       |
