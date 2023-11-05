@@ -8,7 +8,7 @@ you will need a permission plugin. One example for such a plugin is [LuckPerms](
 You could try setting the globale default perference with: `/sortingadmin ClickSort <true/false>` and the individual with `/sortingadmin ClickSort <true/false>`.
 
 ### 3. Key Binding
-Click Sort uses the select block button of minecraft, the button which picks you a block you are looking at in creative mode or the button which creates a stack of an item in the creative inventory if you are clicking on it. The default is the middle mouse button. You may have changed it.
+Click Sort uses the select block button of minecraft (in newer versions of the plugin the right click), the button which picks you a block you are looking at in creative mode or the button which creates a stack of an item in the creative inventory if you are clicking on it. The default is the middle mouse button. You may have changed it.
 
 ***
 If your question isn't solved after reading this: read the wiki or join our discord server: [Discord](https://discord.gg/tyjVfDq)
